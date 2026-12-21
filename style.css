@@ -206,3 +206,13 @@ a.backbtn:hover{background:#ffc2471f;border-color:#ffc24766;color:var(--accent2)
 .mapbox{height:560px;border-radius:var(--radius);border:1px solid var(--line);overflow:hidden;background:var(--panel)}
 .leaflet-popup-content-wrapper,.leaflet-popup-tip{background:var(--panel2);color:var(--text)}.leaflet-popup-content a{color:var(--accent2)}
 @media(max-width:600px){.mapbox{height:420px}}
+/* nav: wrap instead of overflowing */
+nav.top .wrap{flex-wrap:wrap;overflow:visible;row-gap:4px;column-gap:2px}
+nav.top a.link{padding:6px 11px;font-size:.88rem}
+nav.top .brand{margin-right:10px}
+@media(max-width:700px){nav.top{position:static}nav.top .brand{width:100%;margin:0 0 4px}nav.top a.link{padding:5px 9px;font-size:.84rem}}
+@media(min-width:701px) and (max-width:1180px){nav.top .ti{display:none}nav.top a.link{padding:6px 9px}}
+.mapbox{background:#0f1622}
+.leaflet-container{background:#0f1622;font-family:Inter,system-ui,sans-serif}
+.leaflet-tooltip.maplabel{background:transparent;border:0;box-shadow:none;color:#f1eff7;font-weight:600;font-size:12px;text-shadow:0 1px 3px #000,0 0 6px #000;padding:0}
+.leaflet-tooltip.maplabel::before{display:none}

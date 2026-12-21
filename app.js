@@ -184,10 +184,12 @@ map(){
   const pop=c=>{const v=tally(c.gigs,g=>[g.venue]);return `<b>${esc(c.c)}</b> · ${c.gigs.length} gig${c.gigs.length==1?"":"s"}<br>${v.map(([n,k])=>`<a href="${vq(n,c.c)}">${esc(n)}</a> (${k})`).join("<br>")}`;};
   $("app").innerHTML=`<div id="map" class="mapbox"></div>${abroad.length?`<h2>Abroad <span class="count">${abroad.length}</span></h2><div class="minis">${abroad.map(c=>`<a class="mini" href="${q(c.c)}"><b>${esc(c.c)}</b><span>${esc(c.country)} · ${c.gigs.length} gig${c.gigs.length==1?"":"s"}</span></a>`).join("")}</div>`:""}<h2>All towns &amp; cities</h2>${bars(cities.map(c=>[c.c,c.gigs.length]),q)}`;
   if(!window.L){$("map").innerHTML=`<div class="empty">The map couldn't load.</div>`;return;}
-  const m=L.map("map",{scrollWheelZoom:false}).fitBounds([[50.9,-3.2],[53.6,1.6]]);
-  L.tileLayer("https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png",{attribution:"&copy; OpenStreetMap &copy; CARTO",maxZoom:18}).addTo(m);
-  const max=uk[0]?uk[0].gigs.length:1;
-  uk.forEach(c=>{const p=CITY[c.c];if(!p)return;L.circleMarker(p,{radius:7+Math.sqrt(c.gigs.length/max)*22,color:"#ffc247",weight:2,fillColor:"#ff4d5e",fillOpacity:.55}).addTo(m).bindPopup(pop(c)).bindTooltip(`${c.c}: ${c.gigs.length}`);});
+  const m=L.map("map",{scrollWheelZoom:false,zoomSnap:0.25}).fitBounds(innerWidth<600?[[51.3,-2.5],[53.6,1.5]]:[[50.9,-3.2],[53.6,1.6]],{padding:[16,16]});
+  m.attributionControl.addAttribution("Map outline: Natural Earth");
+  if(window.UK_LAND)L.geoJSON(window.UK_LAND,{interactive:false,style:f=>({color:f.properties.name==="United Kingdom"||f.properties.name==="Isle of Man"?"#4a4560":"#2c2938",weight:1,fillColor:f.properties.name==="United Kingdom"||f.properties.name==="Isle of Man"?"#25222f":"#1a1822",fillOpacity:1})}).addTo(m);
+  const max=uk[0]?uk[0].gigs.length:1, small=innerWidth<600, rad=n=>small?5+Math.sqrt(n/max)*13:7+Math.sqrt(n/max)*22;
+  const LBL={"Wolverhampton":"left","Birmingham":"bottom","Coventry":"right","Leicester":"top","Northampton":"bottom","Cambridge":"top","Macclesfield":"left","Manchester":"left"};
+  uk.forEach(c=>{const p=CITY[c.c];if(!p)return;L.circleMarker(p,{radius:rad(c.gigs.length),color:"#ffc247",weight:2,fillColor:"#ff4d5e",fillOpacity:.55}).addTo(m).bindPopup(pop(c)).bindTooltip(`${esc(c.c)} · ${c.gigs.length}`,(()=>{const r=rad(c.gigs.length),d=LBL[c.c]||"right",o={right:[r,0],left:[-r,0],top:[0,-r],bottom:[0,r]}[d];return {permanent:!small||c.gigs.length>=10,direction:d,offset:o,className:"maplabel"};})());});
 },
 stats(){
   const yc=new Map(tally(PAST,g=>[g.date.slice(0,4)])), lastY=+todayISO.slice(0,4), max=Math.max(...yc.values());
