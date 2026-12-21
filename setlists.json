@@ -58,6 +58,51 @@
      "s": 0
     }
    ]
+  },
+  "Finger Eleven": {
+   "url": "https://www.setlist.fm/setlist/finger-eleven/2026/roadmender-northampton-england-6b4f56e2.html",
+   "songs": [
+    {
+     "t": "Above",
+     "s": 0
+    },
+    {
+     "t": "Adrenaline",
+     "s": 0
+    },
+    {
+     "t": "First Time",
+     "s": 0
+    },
+    {
+     "t": "The Mountain",
+     "s": 0
+    },
+    {
+     "t": "Slow Chemical",
+     "s": 0
+    },
+    {
+     "t": "Quicksand",
+     "s": 0
+    },
+    {
+     "t": "One Thing",
+     "s": 0
+    },
+    {
+     "t": "Together Right",
+     "s": 0
+    },
+    {
+     "t": "Good Times",
+     "s": 0
+    },
+    {
+     "t": "Paralyzer",
+     "s": 0
+    }
+   ]
   }
  },
  "2026-07-21-the-flaming-lips": {
@@ -215,6 +260,43 @@
      "s": 1
     }
    ]
+  },
+  "Don't Panic": {
+   "url": "https://www.setlist.fm/setlist/dont-panic/2026/o2-institute-o2-institute2-birmingham-england-b7181a2.html",
+   "songs": [
+    {
+     "t": "Conscience",
+     "s": 0
+    },
+    {
+     "t": "Lifetime Away",
+     "s": 0
+    },
+    {
+     "t": "Woe I",
+     "s": 0
+    },
+    {
+     "t": "The Long Way",
+     "s": 0
+    },
+    {
+     "t": "Calls from Home",
+     "s": 0
+    },
+    {
+     "t": "Honest",
+     "s": 0
+    },
+    {
+     "t": "Silent Engineer",
+     "s": 0
+    },
+    {
+     "t": "Fall of '99",
+     "s": 0
+    }
+   ]
   }
  },
  "2026-07-03-biffy-clyro": {
@@ -330,6 +412,191 @@
      "s": 1
     }
    ]
+  },
+  "Wavves": {
+   "url": "https://www.setlist.fm/setlist/wavves/2026/finsbury-park-london-england-1b4c9544.html",
+   "songs": [
+    {
+     "t": "Way Too Much",
+     "s": 0
+    },
+    {
+     "t": "Idiot",
+     "s": 0
+    },
+    {
+     "t": "King of the Beach",
+     "s": 0
+    },
+    {
+     "t": "Goner",
+     "s": 0
+    },
+    {
+     "t": "So Long",
+     "s": 0
+    },
+    {
+     "t": "Post Acid",
+     "s": 0
+    },
+    {
+     "t": "Demon to Lean On",
+     "s": 0
+    },
+    {
+     "t": "My Head Hurts",
+     "s": 0
+    },
+    {
+     "t": "Nine Is God",
+     "s": 0
+    },
+    {
+     "t": "Green Eyes",
+     "s": 0
+    }
+   ]
+  },
+  "Marmozets": {
+   "url": "https://www.setlist.fm/setlist/marmozets/2026/finsbury-park-london-england-134c9545.html",
+   "songs": [
+    {
+     "t": "A Kiss From a Mother",
+     "s": 0
+    },
+    {
+     "t": "Mes Désirs",
+     "s": 0
+    },
+    {
+     "t": "Move, Shake, Hide",
+     "s": 0
+    },
+    {
+     "t": "Cut Back",
+     "s": 0
+    },
+    {
+     "t": "Captivate You",
+     "s": 0
+    },
+    {
+     "t": "Play",
+     "s": 0
+    },
+    {
+     "t": "Major System Error",
+     "s": 0
+    }
+   ]
+  },
+  "Don Broco": {
+   "url": "https://www.setlist.fm/setlist/don-broco/2026/finsbury-park-london-england-b4c9546.html",
+   "songs": [
+    {
+     "t": "Cellophane",
+     "s": 0
+    },
+    {
+     "t": "Pretty",
+     "s": 0
+    },
+    {
+     "t": "Nightmare Tripping",
+     "s": 0
+    },
+    {
+     "t": "Disappear",
+     "s": 0
+    },
+    {
+     "t": "Gumshield",
+     "s": 0
+    },
+    {
+     "t": "Euphoria",
+     "s": 0
+    },
+    {
+     "t": "Bruce Willis",
+     "s": 0
+    },
+    {
+     "t": "True Believers",
+     "s": 0
+    },
+    {
+     "t": "Everybody",
+     "s": 0
+    },
+    {
+     "t": "Hype Man",
+     "s": 0
+    }
+   ]
+  },
+  "Nothing But Thieves": {
+   "url": "https://www.setlist.fm/setlist/nothing-but-thieves/2026/finsbury-park-london-england-1b4c9540.html",
+   "songs": [
+    {
+     "t": "Amsterdam",
+     "s": 0
+    },
+    {
+     "t": "Is Everybody Going Crazy?",
+     "s": 0
+    },
+    {
+     "t": "Itch",
+     "s": 0
+    },
+    {
+     "t": "Tomorrow Is Closed",
+     "s": 0
+    },
+    {
+     "t": "Particles",
+     "s": 0
+    },
+    {
+     "t": "I'm Not Made by Design",
+     "s": 0
+    },
+    {
+     "t": "If I Get High",
+     "s": 0
+    },
+    {
+     "t": "Sorry",
+     "s": 0
+    },
+    {
+     "t": "Overcome",
+     "s": 0
+    },
+    {
+     "t": "Stray Dogs",
+     "s": 0,
+     "n": "live debut"
+    },
+    {
+     "t": "Oh No :: He Said What?",
+     "s": 0
+    },
+    {
+     "t": "Evolution",
+     "s": 0
+    },
+    {
+     "t": "Welcome to the DCC",
+     "s": 0
+    },
+    {
+     "t": "Impossible",
+     "s": 0
+    }
+   ]
   }
  },
  "2026-03-28-gorillaz": {
@@ -442,6 +709,55 @@
      "t": "Clint Eastwood",
      "s": 1,
      "w": "Sweetie Irie"
+    }
+   ]
+  },
+  "Trueno": {
+   "url": "https://www.setlist.fm/setlist/trueno/2026/motorpoint-arena-nottingham-england-6b4076f6.html",
+   "songs": [
+    {
+     "t": "Fuck el Police",
+     "s": 0
+    },
+    {
+     "t": "Rain III",
+     "s": 0
+    },
+    {
+     "t": "Fresh",
+     "s": 0
+    },
+    {
+     "t": "Real Gangsta Love",
+     "s": 0
+    },
+    {
+     "t": "Lauryn",
+     "s": 0
+    },
+    {
+     "t": "The Roof Is on Fire",
+     "s": 0
+    },
+    {
+     "t": "Tranky funky",
+     "s": 0
+    },
+    {
+     "t": "Tierra zanta",
+     "s": 0
+    },
+    {
+     "t": "Mamichula",
+     "s": 0
+    },
+    {
+     "t": "Cuando el bajo suena",
+     "s": 0
+    },
+    {
+     "t": "Dance Crip",
+     "s": 0
     }
    ]
   }
@@ -860,6 +1176,28 @@
      "s": 0
     }
    ]
+  },
+  "Slate": {
+   "url": "https://www.setlist.fm/setlist/slate/2025/civic-hall-wolverhampton-england-5b583788.html",
+   "songs": [
+    {
+     "t": "St Agatha",
+     "s": 0
+    },
+    {
+     "t": "Tabernacl",
+     "s": 0
+    },
+    {
+     "t": "Deathless",
+     "s": 0
+    },
+    {
+     "t": "Remoter Heaven",
+     "s": 0
+    }
+   ],
+   "partial": true
   }
  },
  "2025-03-13-limp-bizkit": {
@@ -938,6 +1276,17 @@
      "n": "Journey, from tape"
     }
    ]
+  },
+  "Bones": {
+   "url": "https://www.setlist.fm/setlist/bones/2025/bp-pulse-live-birmingham-england-4b58ff06.html",
+   "songs": [
+    {
+     "t": "RedAlert",
+     "s": 0,
+     "n": "samples Dreamscape by Nox Arcana"
+    }
+   ],
+   "partial": true
   }
  },
  "2025-02-04-dropkick-murphys": {
@@ -1148,6 +1497,31 @@
      "s": 1
     }
    ]
+  },
+  "Laurie Wright": {
+   "url": "https://www.setlist.fm/setlist/laurie-wright/2024/o2-academy-birmingham-england-5350bb7d.html",
+   "songs": [
+    {
+     "t": "We're Only Warming Up",
+     "s": 0
+    },
+    {
+     "t": "The Rockstar & The Fan",
+     "s": 0
+    },
+    {
+     "t": "Rock & Roll Ain't Dead While We're Living",
+     "s": 0
+    },
+    {
+     "t": "It Was All Part of the Plan",
+     "s": 0
+    },
+    {
+     "t": "Wendy McKenzie",
+     "s": 0
+    }
+   ]
   }
  },
  "2024-08-18-pj-harvey": {
@@ -1242,6 +1616,127 @@
     {
      "t": "White Chalk",
      "s": 1
+    }
+   ]
+  },
+  "Tirzah": {
+   "url": "https://www.setlist.fm/setlist/tirzah/2024/gunnersbury-park-london-england-7356827d.html",
+   "songs": [
+    {
+     "t": "Send Me",
+     "s": 0
+    },
+    {
+     "t": "their love",
+     "s": 0
+    },
+    {
+     "t": "he made",
+     "s": 0
+    },
+    {
+     "t": "Promises",
+     "s": 0
+    },
+    {
+     "t": "F22",
+     "s": 0
+    },
+    {
+     "t": "u all the time",
+     "s": 0
+    },
+    {
+     "t": "No Limit",
+     "s": 0
+    },
+    {
+     "t": "Stars",
+     "s": 0
+    },
+    {
+     "t": "2 D I C U V",
+     "s": 0
+    },
+    {
+     "t": "6 Phrazes",
+     "s": 0
+    },
+    {
+     "t": "nightmare",
+     "s": 0
+    },
+    {
+     "t": "Reach Hi",
+     "s": 0
+    }
+   ]
+  },
+  "Big Thief": {
+   "url": "https://www.setlist.fm/setlist/big-thief/2024/gunnersbury-park-london-england-53568385.html",
+   "songs": [
+    {
+     "t": "All Night All Day",
+     "s": 0,
+     "n": "Adrianne solo acoustic"
+    },
+    {
+     "t": "Simulation Swarm",
+     "s": 0
+    },
+    {
+     "t": "Flower of Blood",
+     "s": 0
+    },
+    {
+     "t": "Vampire Empire",
+     "s": 0
+    },
+    {
+     "t": "Not",
+     "s": 0
+    },
+    {
+     "t": "Dragon New Warm Mountain I Believe in You",
+     "s": 0
+    },
+    {
+     "t": "No Fear",
+     "s": 0
+    },
+    {
+     "t": "Words",
+     "s": 0
+    },
+    {
+     "t": "Grandmother",
+     "s": 0
+    },
+    {
+     "t": "Incomprehensible",
+     "s": 0,
+     "n": "shortened"
+    }
+   ]
+  },
+  "Shida Shahabi": {
+   "url": "https://www.setlist.fm/setlist/shida-shahabi/2024/gunnersbury-park-london-england-73568275.html",
+   "songs": [
+    {
+     "t": "Kinsei",
+     "s": 0
+    },
+    {
+     "t": "Living Circle",
+     "s": 0
+    },
+    {
+     "t": "Remain",
+     "s": 0
+    },
+    {
+     "t": "Tecum",
+     "s": 0
     }
    ]
   }
@@ -1466,6 +1961,74 @@
      "s": 1
     }
    ]
+  },
+  "Defects": {
+   "url": "https://www.setlist.fm/setlist/defects/2023/o2-academy-birmingham-england-3a34deb.html",
+   "songs": [
+    {
+     "t": "Lockdown",
+     "s": 0
+    },
+    {
+     "t": "End of Days",
+     "s": 0
+    },
+    {
+     "t": "Dream Awake",
+     "s": 0
+    }
+   ],
+   "partial": true
+  },
+  "Dashboard Confessional": {
+   "url": "https://www.setlist.fm/setlist/dashboard-confessional/2023/o2-academy-birmingham-england-1ba34d74.html",
+   "songs": [
+    {
+     "t": "The Best Deceptions",
+     "s": 0,
+     "n": "Chris solo"
+    },
+    {
+     "t": "Don't Wait",
+     "s": 0
+    },
+    {
+     "t": "The Sharp Hint of New Tears",
+     "s": 0
+    },
+    {
+     "t": "The Good Fight",
+     "s": 0
+    },
+    {
+     "t": "Turpentine Chaser",
+     "s": 0
+    },
+    {
+     "t": "Saints and Sailors",
+     "s": 0
+    },
+    {
+     "t": "Screaming Infidelities",
+     "s": 0
+    },
+    {
+     "t": "Again I Go Unnoticed",
+     "s": 0
+    },
+    {
+     "t": "Stolen",
+     "s": 0
+    },
+    {
+     "t": "Vindicated",
+     "s": 0
+    },
+    {
+     "t": "Hands Down",
+     "s": 0
+    }
+   ]
   }
  },
  "2023-08-28-the-who": {
@@ -1585,6 +2148,119 @@
      "n": "with orchestra"
     }
    ]
+  },
+  "The Lightning Seeds": {
+   "url": "https://www.setlist.fm/setlist/the-lightning-seeds/2023/sandringham-house-sandringham-england-13a57141.html",
+   "songs": [
+    {
+     "t": "Change",
+     "s": 0
+    },
+    {
+     "t": "Ready or Not",
+     "s": 0
+    },
+    {
+     "t": "What If...",
+     "s": 0
+    },
+    {
+     "t": "Marvellous",
+     "s": 0
+    },
+    {
+     "t": "All I Want",
+     "s": 0
+    },
+    {
+     "t": "Sense",
+     "s": 0
+    },
+    {
+     "t": "Sugar Coated Iceberg",
+     "s": 0
+    },
+    {
+     "t": "Great to Be Alive",
+     "s": 0
+    },
+    {
+     "t": "Perfect",
+     "s": 0
+    },
+    {
+     "t": "Losing You",
+     "s": 0
+    },
+    {
+     "t": "You Showed Me",
+     "s": 0,
+     "n": "The Byrds cover, with snippets of Imagine and All You Need Is Love"
+    },
+    {
+     "t": "Lucky You",
+     "s": 0
+    },
+    {
+     "t": "The Life of Riley",
+     "s": 0
+    },
+    {
+     "t": "Pure",
+     "s": 0
+    },
+    {
+     "t": "Three Lions",
+     "s": 0,
+     "n": "Baddiel, Skinner & Lightning Seeds"
+    }
+   ]
+  },
+  "Richard Ashcroft": {
+   "url": "https://www.setlist.fm/setlist/richard-ashcroft/2023/sandringham-house-sandringham-england-3a57147.html",
+   "songs": [
+    {
+     "t": "Sonnet",
+     "s": 0
+    },
+    {
+     "t": "Space and Time",
+     "s": 0
+    },
+    {
+     "t": "A Song for the Lovers",
+     "s": 0
+    },
+    {
+     "t": "Break the Night With Colour",
+     "s": 0
+    },
+    {
+     "t": "They Don't Own Me",
+     "s": 0
+    },
+    {
+     "t": "Hold On",
+     "s": 0
+    },
+    {
+     "t": "Music Is Power",
+     "s": 0
+    },
+    {
+     "t": "Lucky Man",
+     "s": 0
+    },
+    {
+     "t": "The Drugs Don't Work",
+     "s": 0
+    },
+    {
+     "t": "Bitter Sweet Symphony",
+     "s": 0,
+     "w": "his son, on guitar"
+    }
+   ]
   }
  },
  "2023-07-08-blur": {
@@ -1700,6 +2376,105 @@
     {
      "t": "The Universal",
      "s": 1
+    }
+   ]
+  },
+  "Jockstrap": {
+   "url": "https://www.setlist.fm/setlist/jockstrap/2023/wembley-stadium-london-england-53a7cb09.html",
+   "songs": [
+    {
+     "t": "Jennifer B",
+     "s": 0
+    },
+    {
+     "t": "Neon",
+     "s": 0
+    },
+    {
+     "t": "Glasgow",
+     "s": 0
+    },
+    {
+     "t": "Greatest Hits",
+     "s": 0
+    },
+    {
+     "t": "Concrete Over Water",
+     "s": 0
+    },
+    {
+     "t": "50/50",
+     "s": 0
+    }
+   ]
+  },
+  "Sleaford Mods": {
+   "url": "https://www.setlist.fm/setlist/sleaford-mods/2023/wembley-stadium-london-england-5ba7cb10.html",
+   "songs": [
+    {
+     "t": "UK GRIM",
+     "s": 0
+    },
+    {
+     "t": "On the Ground",
+     "s": 0
+    },
+    {
+     "t": "Pit 2 Pit",
+     "s": 0
+    },
+    {
+     "t": "Force 10 From Navarone",
+     "s": 0
+    },
+    {
+     "t": "Tilldipper",
+     "s": 0
+    },
+    {
+     "t": "Tory Kong",
+     "s": 0
+    },
+    {
+     "t": "Mork n Mindy",
+     "s": 0
+    },
+    {
+     "t": "Jobseeker",
+     "s": 0
+    },
+    {
+     "t": "Tweet Tweet Tweet",
+     "s": 0
+    }
+   ]
+  },
+  "Self Esteem": {
+   "url": "https://www.setlist.fm/setlist/self-esteem/2023/wembley-stadium-london-england-4ba7cb16.html",
+   "songs": [
+    {
+     "t": "Prioritise Pleasure",
+     "s": 0
+    },
+    {
+     "t": "Fucking Wizardry",
+     "s": 0
+    },
+    {
+     "t": "Mother",
+     "s": 0
+    },
+    {
+     "t": "How Can I Help You",
+     "s": 0
+    },
+    {
+     "t": "You Forever",
+     "s": 0
+    },
+    {
+     "t": "I Do This All the Time",
+     "s": 0
     }
    ]
   }
@@ -1900,6 +2675,16 @@
      "n": "Carly Simon, outro tape"
     }
    ]
+  },
+  "Headsticks": {
+   "url": "https://www.setlist.fm/setlist/headsticks/2023/hmv-empire-coventry-england-33a620a1.html",
+   "songs": [
+    {
+     "t": "Tyger Tyger",
+     "s": 0
+    }
+   ],
+   "partial": true
   }
  },
  "2023-03-12-all-time-low": {
@@ -2086,6 +2871,51 @@
     {
      "t": "One Day Like This",
      "s": 1
+    }
+   ]
+  },
+  "Richard Hawley": {
+   "url": "https://www.setlist.fm/setlist/richard-hawley/2022/audley-end-house-saffron-walden-england-43b3e3cf.html",
+   "songs": [
+    {
+     "t": "Off My Mind",
+     "s": 0
+    },
+    {
+     "t": "Alone",
+     "s": 0
+    },
+    {
+     "t": "Standing at the Sky's Edge",
+     "s": 0
+    },
+    {
+     "t": "Tonight the Streets Are Ours",
+     "s": 0
+    },
+    {
+     "t": "Coles Corner",
+     "s": 0
+    },
+    {
+     "t": "Heart of Oak",
+     "s": 0
+    },
+    {
+     "t": "Don't Stare at the Sun",
+     "s": 0
+    },
+    {
+     "t": "Time Is",
+     "s": 0
+    },
+    {
+     "t": "Down in the Woods",
+     "s": 0
+    },
+    {
+     "t": "Is There a Pill?",
+     "s": 0
     }
    ]
   }
@@ -2330,6 +3160,89 @@
      "n": "cover of SR-71"
     }
    ]
+  },
+  "Lit": {
+   "url": "https://www.setlist.fm/setlist/lit/2022/o2-academy-birmingham-england-4bb6c7ce.html",
+   "songs": [
+    {
+     "t": "Four",
+     "s": 0
+    },
+    {
+     "t": "Zip-Lock",
+     "s": 0
+    },
+    {
+     "t": "Something to Someone",
+     "s": 0
+    },
+    {
+     "t": "Do It Again",
+     "s": 0
+    },
+    {
+     "t": "Mouth Shut",
+     "s": 0
+    },
+    {
+     "t": "Miserable",
+     "s": 0
+    },
+    {
+     "t": "Kicked Off the Plane",
+     "s": 0
+    },
+    {
+     "t": "Over My Head",
+     "s": 0
+    },
+    {
+     "t": "My Own Worst Enemy",
+     "s": 0
+    }
+   ]
+  },
+  "The Dollyrots": {
+   "url": "https://www.setlist.fm/setlist/the-dollyrots/2022/o2-academy-birmingham-england-53b6c7cd.html",
+   "songs": [
+    {
+     "t": "My Best Friend's Hot",
+     "s": 0
+    },
+    {
+     "t": "Everything",
+     "s": 0
+    },
+    {
+     "t": "Jackie Chan",
+     "s": 0
+    },
+    {
+     "t": "I Know How to Party",
+     "s": 0
+    },
+    {
+     "t": "Twist Me to the Left",
+     "s": 0
+    },
+    {
+     "t": "Too Fun for My Health",
+     "s": 0
+    },
+    {
+     "t": "City of Angels",
+     "s": 0
+    },
+    {
+     "t": "Brand New Key",
+     "s": 0,
+     "n": "Melanie cover"
+    },
+    {
+     "t": "Because I'm Awesome",
+     "s": 0
+    }
+   ]
   }
  },
  "2022-03-05-alkaline-trio": {
@@ -2407,6 +3320,104 @@
     {
      "t": "Time to Waste",
      "s": 1
+    }
+   ]
+  },
+  "Destroy Boys": {
+   "url": "https://www.setlist.fm/setlist/destroy-boys/2022/o2-academy-birmingham-england-b899982.html",
+   "songs": [
+    {
+     "t": "American River",
+     "s": 0
+    },
+    {
+     "t": "Vixen",
+     "s": 0
+    },
+    {
+     "t": "Drink",
+     "s": 0
+    },
+    {
+     "t": "Duck Eat Duck World",
+     "s": 0
+    },
+    {
+     "t": "Muzzle",
+     "s": 0
+    },
+    {
+     "t": "Fences",
+     "s": 0
+    },
+    {
+     "t": "Locker Room Bully",
+     "s": 0
+    },
+    {
+     "t": "Crybaby",
+     "s": 0
+    },
+    {
+     "t": "I Threw Glass at My Friend's Eyes and Now I'm on Probation",
+     "s": 0
+    }
+   ]
+  },
+  "Taking Back Sunday": {
+   "url": "https://www.setlist.fm/setlist/taking-back-sunday/2022/o2-academy-birmingham-england-389998f.html",
+   "songs": [
+    {
+     "t": "What's It Feel Like to Be a Ghost?",
+     "s": 0
+    },
+    {
+     "t": "A Decade Under the Influence",
+     "s": 0
+    },
+    {
+     "t": "Error: Operator",
+     "s": 0
+    },
+    {
+     "t": "Tidal Wave",
+     "s": 0
+    },
+    {
+     "t": "Liar (It Takes One to Know One)",
+     "s": 0
+    },
+    {
+     "t": "You're So Last Summer",
+     "s": 0
+    },
+    {
+     "t": "Better Homes and Gardens",
+     "s": 0
+    },
+    {
+     "t": "Timberwolves at New Jersey",
+     "s": 0
+    },
+    {
+     "t": "Set Phasers to Stun",
+     "s": 0
+    },
+    {
+     "t": "Flicker, Fade",
+     "s": 0
+    },
+    {
+     "t": "You Can't Look Back",
+     "s": 0
+    },
+    {
+     "t": "Cute Without the 'E' (Cut From the Team)",
+     "s": 0
+    },
+    {
+     "t": "MakeDamnSure",
+     "s": 0
     }
    ]
   }
@@ -2498,6 +3509,94 @@
     {
      "t": "A Really Cool Dance Song",
      "s": 1
+    }
+   ]
+  },
+  "Not Ur Girlfrenz": {
+   "url": "https://www.setlist.fm/setlist/not-ur-girlfrenz/2020/o2-academy-birmingham-england-5b982f44.html",
+   "songs": [
+    {
+     "t": "Warped",
+     "s": 0
+    },
+    {
+     "t": "Song About You",
+     "s": 0
+    },
+    {
+     "t": "Game Over",
+     "s": 0
+    },
+    {
+     "t": "I'm Not Okay (I Promise)",
+     "s": 0,
+     "n": "My Chemical Romance cover"
+    },
+    {
+     "t": "Somehow",
+     "s": 0
+    },
+    {
+     "t": "Never Stop",
+     "s": 0
+    },
+    {
+     "t": "No One Asked You Anyway",
+     "s": 0
+    },
+    {
+     "t": "Wannabe",
+     "s": 0,
+     "n": "Spice Girls cover"
+    }
+   ]
+  },
+  "Simple Plan": {
+   "url": "https://www.setlist.fm/setlist/simple-plan/2020/o2-academy-birmingham-england-43982f3b.html",
+   "songs": [
+    {
+     "t": "I'd Do Anything",
+     "s": 0
+    },
+    {
+     "t": "Jump",
+     "s": 0
+    },
+    {
+     "t": "Welcome to My Life",
+     "s": 0
+    },
+    {
+     "t": "Shut Up!",
+     "s": 0
+    },
+    {
+     "t": "Boom!",
+     "s": 0
+    },
+    {
+     "t": "Addicted",
+     "s": 0
+    },
+    {
+     "t": "What's New Scooby-Doo?",
+     "s": 0
+    },
+    {
+     "t": "Summer Paradise",
+     "s": 0
+    },
+    {
+     "t": "Where I Belong",
+     "s": 0
+    },
+    {
+     "t": "I'm Just a Kid",
+     "s": 0
+    },
+    {
+     "t": "Perfect",
+     "s": 0
     }
    ]
   }
@@ -3127,6 +4226,35 @@
     },
     {
      "t": "Pandora",
+     "s": 0
+    }
+   ]
+  },
+  "Fightstar": {
+   "url": "https://www.setlist.fm/setlist/fightstar/2008/carling-academy-birmingham-england-43edc3c7.html",
+   "songs": [
+    {
+     "t": "We Apologise for Nothing",
+     "s": 0
+    },
+    {
+     "t": "Grand Unification, Part I",
+     "s": 0
+    },
+    {
+     "t": "Deathcar",
+     "s": 0
+    },
+    {
+     "t": "Floods",
+     "s": 0
+    },
+    {
+     "t": "Paint Your Target",
+     "s": 0
+    },
+    {
+     "t": "Palahniuk's Laughter",
      "s": 0
     }
    ]
