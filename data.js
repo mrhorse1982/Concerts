@@ -1484,7 +1484,630 @@ window.GIGS=[
 "venue": "Hatfield Park",
 "city": "Hatfield, England, United Kingdom",
 "festival": true,
-"id": "2025-05-24-slam-dunk-festival-south-2025"
+"id": "2025-05-24-slam-dunk-festival-south-2025",
+"sets": {
+"A Day To Remember": {
+"url": "https://www.setlist.fm/setlist/a-day-to-remember/2025/hatfield-park-hatfield-england-5b5c7f84.html",
+"songs": [
+{
+"t": "Also sprach Zarathustra, op. 30",
+"s": 0,
+"n": "intro tape"
+},
+{
+"t": "The Downfall of Us All",
+"s": 0
+},
+{
+"t": "I'm Made of Wax, Larry, What Are You Made Of?",
+"s": 0
+},
+{
+"t": "2nd Sucks",
+"s": 0
+},
+{
+"t": "Right Back at It Again",
+"s": 0
+},
+{
+"t": "Bad Blood",
+"s": 0
+},
+{
+"t": "Paranoia",
+"s": 0
+},
+{
+"t": "Rescue Me",
+"s": 0,
+"n": "Marshmello cover"
+},
+{
+"t": "Have Faith in Me",
+"s": 0
+},
+{
+"t": "Since U Been Gone",
+"s": 0,
+"n": "Kelly Clarkson cover, after a snippet of Pantera's Walk"
+},
+{
+"t": "All My Friends",
+"s": 0
+},
+{
+"t": "You Be Tails, I'll Be Sonic",
+"s": 0,
+"n": "abridged"
+},
+{
+"t": "Mr. Highway's Thinking About the End",
+"s": 0,
+"n": "abridged"
+},
+{
+"t": "Resentment",
+"s": 0
+},
+{
+"t": "LeBron",
+"s": 0
+},
+{
+"t": "Feedback",
+"s": 0
+},
+{
+"t": "Miracle",
+"s": 0
+},
+{
+"t": "All I Want",
+"s": 0
+},
+{
+"t": "Sometimes You're the Hammer, Sometimes You're the Nail",
+"s": 0
+},
+{
+"t": "If It Means a Lot to You",
+"s": 0
+},
+{
+"t": "Flowers",
+"s": 0
+},
+{
+"t": "All Signs Point to Lauderdale",
+"s": 0
+}
+]
+},
+"Neck Deep": {
+"url": "https://www.setlist.fm/setlist/neck-deep/2025/hatfield-park-hatfield-england-735c7e59.html",
+"songs": [
+{
+"t": "Heartbreak of the Century",
+"s": 0
+},
+{
+"t": "STFU",
+"s": 0
+},
+{
+"t": "Take Me With You",
+"s": 0
+},
+{
+"t": "Motion Sickness",
+"s": 0
+},
+{
+"t": "Lowlife",
+"s": 0
+},
+{
+"t": "Kali Ma",
+"s": 0
+},
+{
+"t": "Gold Steps",
+"s": 0,
+"n": "restarted after a crowd injury"
+},
+{
+"t": "Can't Kick Up the Roots",
+"s": 0
+},
+{
+"t": "You Should See Me Now",
+"s": 0,
+"n": "live debut"
+},
+{
+"t": "She's a God",
+"s": 0
+},
+{
+"t": "We Need More Bricks",
+"s": 0,
+"n": "fake bricks thrown into the crowd"
+},
+{
+"t": "Dumbstruck Dumbf**k",
+"s": 0
+},
+{
+"t": "A Part of Me",
+"s": 0
+},
+{
+"t": "December",
+"s": 0,
+"n": "played as December (Again)"
+},
+{
+"t": "In Bloom",
+"s": 0,
+"n": "confetti"
+}
+]
+},
+"The Used": {
+"url": "https://www.setlist.fm/setlist/the-used/2025/hatfield-park-hatfield-england-b5f1506.html",
+"songs": [
+{
+"t": "In Love and Death",
+"s": 0
+},
+{
+"t": "Take It Away",
+"s": 0
+},
+{
+"t": "I Caught Fire",
+"s": 0
+},
+{
+"t": "Let It Bleed",
+"s": 0
+},
+{
+"t": "All That I've Got",
+"s": 0
+},
+{
+"t": "Cut Up Angels",
+"s": 0
+},
+{
+"t": "Listening",
+"s": 0
+},
+{
+"t": "Yesterday's Feelings",
+"s": 0
+},
+{
+"t": "Light With a Sharpened Edge",
+"s": 0
+},
+{
+"t": "Sound Effects and Overdramatics",
+"s": 0
+},
+{
+"t": "Hard to Say",
+"s": 0
+},
+{
+"t": "Lunacy Fringe",
+"s": 0
+},
+{
+"t": "I'm a Fake",
+"s": 0
+},
+{
+"t": "Under Pressure",
+"s": 0,
+"n": "outro tape, Queen & David Bowie"
+}
+]
+},
+"The Ataris": {
+"url": "https://www.setlist.fm/setlist/the-ataris/2025/hatfield-park-hatfield-england-735c7e4d.html",
+"songs": [
+{
+"t": "In This Diary",
+"s": 0
+},
+{
+"t": "Unopened Letter to the World",
+"s": 0
+},
+{
+"t": "The Hero Dies in This One",
+"s": 0
+},
+{
+"t": "Takeoffs and Landings",
+"s": 0
+},
+{
+"t": "Your Boyfriend Sucks",
+"s": 0
+},
+{
+"t": "Boxcar",
+"s": 0,
+"n": "Jawbreaker cover"
+},
+{
+"t": "The Boys of Summer",
+"s": 0,
+"n": "Don Henley cover"
+},
+{
+"t": "San Dimas High School Football Rules",
+"s": 0
+},
+{
+"t": "I Won't Spend Another Night Alone",
+"s": 0
+},
+{
+"t": "So Long, Astoria",
+"s": 0
+}
+]
+},
+"The Starting Line": {
+"url": "https://www.setlist.fm/setlist/the-starting-line/2025/hatfield-park-hatfield-england-735c7e41.html",
+"songs": [
+{
+"t": "Almost There, Going Nowhere",
+"s": 0
+},
+{
+"t": "Up & Go",
+"s": 0
+},
+{
+"t": "Surprise, Surprise",
+"s": 0
+},
+{
+"t": "Are You Alone",
+"s": 0
+},
+{
+"t": "21",
+"s": 0
+},
+{
+"t": "Making Love to the Camera",
+"s": 0
+},
+{
+"t": "Direction",
+"s": 0
+},
+{
+"t": "Island",
+"s": 0
+},
+{
+"t": "Left Coast Envy",
+"s": 0
+},
+{
+"t": "Leaving",
+"s": 0
+},
+{
+"t": "The Best of Me",
+"s": 0
+}
+]
+},
+"Less Than Jake": {
+"url": "https://www.setlist.fm/setlist/less-than-jake/2025/hatfield-park-hatfield-england-6b5c7e62.html",
+"songs": [
+{
+"t": "Billie Jean",
+"s": 0,
+"n": "intro tape, Michael Jackson"
+},
+{
+"t": "Gainesville Rock City",
+"s": 0
+},
+{
+"t": "Lie to Me",
+"s": 0
+},
+{
+"t": "Johnny Quest Thinks We're Sellouts",
+"s": 0
+},
+{
+"t": "Walking Pipebomb",
+"s": 0
+},
+{
+"t": "All My Best Friends Are Metalheads",
+"s": 0
+},
+{
+"t": "Not My Problem",
+"s": 0
+},
+{
+"t": "Automatic",
+"s": 0
+},
+{
+"t": "Brand New Day",
+"s": 0
+},
+{
+"t": "The Science of Selling Yourself Short",
+"s": 0
+},
+{
+"t": "Animaniacs",
+"s": 0,
+"n": "TV theme cover"
+},
+{
+"t": "Sunny Side",
+"s": 0
+},
+{
+"t": "History of a Boring Town",
+"s": 0
+},
+{
+"t": "The High Cost of Low Living",
+"s": 0
+},
+{
+"t": "The Rest of My Life",
+"s": 0
+},
+{
+"t": "Last One Out of Liberty City",
+"s": 0
+},
+{
+"t": "Look What Happened",
+"s": 0
+}
+]
+},
+"Finch": {
+"url": "https://www.setlist.fm/setlist/finch/2025/hatfield-park-hatfield-england-735c7e71.html",
+"songs": [
+{
+"t": "Three Simple Words",
+"s": 0
+},
+{
+"t": "Grey Matter",
+"s": 0
+},
+{
+"t": "Miro",
+"s": 0
+},
+{
+"t": "Ravenous",
+"s": 0
+},
+{
+"t": "Letters to You",
+"s": 0
+},
+{
+"t": "Bitemarks and Bloodstains",
+"s": 0
+},
+{
+"t": "Horror Island",
+"s": 0
+},
+{
+"t": "Stay With Me",
+"s": 0
+},
+{
+"t": "Insomniatic Meat",
+"s": 0
+},
+{
+"t": "Palpatine",
+"s": 0
+},
+{
+"t": "What It Is to Burn",
+"s": 0
+}
+]
+},
+"Home Grown": {
+"url": "https://www.setlist.fm/setlist/home-grown/2025/hatfield-park-hatfield-england-635c7e6b.html",
+"songs": [
+{
+"t": "Tomorrow",
+"s": 0
+},
+{
+"t": "I Love You, NOT",
+"s": 0
+},
+{
+"t": "Second Best",
+"s": 0
+},
+{
+"t": "Give It Up",
+"s": 0
+},
+{
+"t": "I'll Never Fall in Love",
+"s": 0
+},
+{
+"t": "Get a Job",
+"s": 0
+},
+{
+"t": "Surfer Girl",
+"s": 0
+},
+{
+"t": "Kiss Me, Diss Me",
+"s": 0
+},
+{
+"t": "You're Not Alone",
+"s": 0
+}
+]
+},
+"Save Ferris": {
+"url": "https://www.setlist.fm/setlist/save-ferris/2025/hatfield-park-hatfield-england-7b5c7e48.html",
+"songs": [
+{
+"t": "Anything",
+"s": 0
+},
+{
+"t": "The World Is New",
+"s": 0
+},
+{
+"t": "Goodbye",
+"s": 0
+},
+{
+"t": "Artificial Life",
+"s": 0,
+"n": "Operation Ivy cover"
+},
+{
+"t": "I Know",
+"s": 0
+},
+{
+"t": "Too Drunk to Fuck",
+"s": 0,
+"n": "Dead Kennedys cover"
+},
+{
+"t": "Come On Eileen",
+"s": 0,
+"n": "Dexys Midnight Runners cover"
+}
+]
+},
+"The Aquabats": {
+"url": "https://www.setlist.fm/setlist/the-aquabats/2025/hatfield-park-hatfield-england-6b5c7e4e.html",
+"songs": [
+{
+"t": "The Shark Fighter!",
+"s": 0
+},
+{
+"t": "Super Rad!",
+"s": 0
+},
+{
+"t": "Red Sweater!",
+"s": 0
+},
+{
+"t": "Pizza Day!",
+"s": 0
+},
+{
+"t": "No Rewind!",
+"s": 0
+},
+{
+"t": "Look at Me, I'm a Winner!",
+"s": 0
+},
+{
+"t": "Super Show Theme Song!",
+"s": 0
+},
+{
+"t": "Cat with 2 Heads!",
+"s": 0
+},
+{
+"t": "Where Is Walter Fang?!",
+"s": 0
+},
+{
+"t": "Martian Girl!",
+"s": 0
+},
+{
+"t": "Fashion Zombies!",
+"s": 0
+},
+{
+"t": "Pool Party!",
+"s": 0
+}
+]
+},
+"Twin Atlantic": {
+"url": "https://www.setlist.fm/setlist/twin-atlantic/2025/hatfield-park-hatfield-england-7b5c7e40.html",
+"songs": [
+{
+"t": "Salvation",
+"s": 0
+},
+{
+"t": "No Sleep",
+"s": 0
+},
+{
+"t": "Hold On",
+"s": 0
+},
+{
+"t": "Make a Beast of Myself",
+"s": 0
+},
+{
+"t": "Free",
+"s": 0
+},
+{
+"t": "World Class Entertainment",
+"s": 0
+},
+{
+"t": "Asleep",
+"s": 0
+},
+{
+"t": "Brothers & Sisters",
+"s": 0
+},
+{
+"t": "Heart and Soul",
+"s": 0
+}
+]
+}
+}
 },
 {
 "date": "2025-04-25",
@@ -2296,7 +2919,516 @@ window.GIGS=[
 "venue": "Hatfield Park",
 "city": "Hatfield, England, United Kingdom",
 "festival": true,
-"id": "2024-05-25-slam-dunk-festival-south-2024"
+"id": "2024-05-25-slam-dunk-festival-south-2024",
+"sets": {
+"You Me At Six": {
+"url": "https://www.setlist.fm/setlist/you-me-at-six/2024/hatfield-park-hatfield-england-3ab1547.html",
+"songs": [
+{
+"t": "Save It for the Bedroom",
+"s": 0
+},
+{
+"t": "Reckless",
+"s": 0
+},
+{
+"t": "Lived a Lie",
+"s": 0
+},
+{
+"t": "Kiss and Tell",
+"s": 0
+},
+{
+"t": "Straight to My Head",
+"s": 0
+},
+{
+"t": "Liquid Confidence",
+"s": 0
+},
+{
+"t": "Bite My Tongue",
+"s": 0
+},
+{
+"t": "No Future? Yeah Right",
+"s": 0
+},
+{
+"t": "The Consequence",
+"s": 0,
+"w": "Sean Smith"
+},
+{
+"t": "Loverboy",
+"s": 0
+},
+{
+"t": "The Swarm",
+"s": 0
+},
+{
+"t": "Jealous Minds Think Alike",
+"s": 0,
+"n": "first time since 2019"
+},
+{
+"t": "Room to Breathe",
+"s": 0
+},
+{
+"t": "Stay With Me",
+"s": 0
+},
+{
+"t": "Always Attract",
+"s": 0,
+"w": "Elissa Franceschi"
+},
+{
+"t": "Take on the World",
+"s": 0
+},
+{
+"t": "Underdog",
+"s": 0
+},
+{
+"t": "Beautiful Way",
+"s": 0
+}
+]
+},
+"The All-American Rejects": {
+"url": "https://www.setlist.fm/setlist/the-allamerican-rejects/2024/hatfield-park-hatfield-england-33ab1459.html",
+"songs": [
+{
+"t": "Swing, Swing",
+"s": 0
+},
+{
+"t": "Fallin' Apart",
+"s": 0
+},
+{
+"t": "My Paper Heart",
+"s": 0
+},
+{
+"t": "One More Sad Song",
+"s": 0
+},
+{
+"t": "Stab My Back",
+"s": 0
+},
+{
+"t": "I Wanna",
+"s": 0
+},
+{
+"t": "Dirty Little Secret",
+"s": 0
+},
+{
+"t": "Kids in the Street",
+"s": 0
+},
+{
+"t": "Sweat",
+"s": 0
+},
+{
+"t": "It Ends Tonight",
+"s": 0
+},
+{
+"t": "Move Along",
+"s": 0
+},
+{
+"t": "Gives You Hell",
+"s": 0
+}
+]
+},
+"Boys Like Girls": {
+"url": "https://www.setlist.fm/setlist/boys-like-girls/2024/hatfield-park-hatfield-england-3bab1464.html",
+"songs": [
+{
+"t": "Love Drunk",
+"s": 0
+},
+{
+"t": "Five Minutes to Midnight",
+"s": 0
+},
+{
+"t": "BLOOD AND SUGAR",
+"s": 0
+},
+{
+"t": "She's Got a Boyfriend Now",
+"s": 0
+},
+{
+"t": "LANGUAGE",
+"s": 0
+},
+{
+"t": "Heels Over Head",
+"s": 0
+},
+{
+"t": "Thunder",
+"s": 0
+},
+{
+"t": "MIRACLE",
+"s": 0
+},
+{
+"t": "Hero/Heroine",
+"s": 0
+},
+{
+"t": "The Great Escape",
+"s": 0,
+"n": "restarted after the first chorus"
+},
+{
+"t": "Love Drunk",
+"s": 0,
+"n": "snippet to end the set"
+}
+]
+},
+"Mallory Knox": {
+"url": "https://www.setlist.fm/setlist/mallory-knox/2024/hatfield-park-hatfield-england-3bab146c.html",
+"songs": [
+{
+"t": "Beggars",
+"s": 0
+},
+{
+"t": "Wake Up",
+"s": 0
+},
+{
+"t": "Getaway",
+"s": 0
+},
+{
+"t": "Ghost in the Mirror",
+"s": 0
+},
+{
+"t": "Shout at the Moon",
+"s": 0
+},
+{
+"t": "Sugar",
+"s": 0
+},
+{
+"t": "Oceans",
+"s": 0
+},
+{
+"t": "Better Off Without You",
+"s": 0
+},
+{
+"t": "Lighthouse",
+"s": 0
+}
+]
+},
+"Head Automatica": {
+"url": "https://www.setlist.fm/setlist/head-automatica/2024/hatfield-park-hatfield-england-1bab1530.html",
+"songs": [
+{
+"t": "At the Speed of a Yellow Bullet",
+"s": 0
+},
+{
+"t": "Brooklyn Is Burning",
+"s": 0
+},
+{
+"t": "Solid Gold Telephone",
+"s": 0
+},
+{
+"t": "Graduation Day",
+"s": 0
+},
+{
+"t": "Dance Party Plus",
+"s": 0
+},
+{
+"t": "Disco Hades II",
+"s": 0
+},
+{
+"t": "The Razor",
+"s": 0
+},
+{
+"t": "Bear the Cross",
+"s": 0
+},
+{
+"t": "I Shot William H. Macy",
+"s": 0
+},
+{
+"t": "Beating Heart Baby",
+"s": 0
+}
+]
+},
+"Asking Alexandria": {
+"url": "https://www.setlist.fm/setlist/asking-alexandria/2024/hatfield-park-hatfield-england-23ab1443.html",
+"songs": [
+{
+"t": "Closure",
+"s": 0
+},
+{
+"t": "Alone Again",
+"s": 0
+},
+{
+"t": "Down to Hell",
+"s": 0
+},
+{
+"t": "Into the Fire",
+"s": 0
+},
+{
+"t": "Where Did It Go?",
+"s": 0
+},
+{
+"t": "Dark Void",
+"s": 0
+},
+{
+"t": "Moving On",
+"s": 0
+},
+{
+"t": "The Final Episode (Let's Change the Channel)",
+"s": 0
+},
+{
+"t": "Alone in a Room",
+"s": 0
+}
+]
+},
+"The Blackout": {
+"url": "https://www.setlist.fm/setlist/the-blackout/2024/hatfield-park-hatfield-england-3bab1448.html",
+"songs": [
+{
+"t": "ShutTheFuckUppercut",
+"s": 0
+},
+{
+"t": "Save Our Selves (The Warning)",
+"s": 0,
+"w": "Charlie Rolfe"
+},
+{
+"t": "Top of the World",
+"s": 0
+},
+{
+"t": "The Fire",
+"s": 0
+},
+{
+"t": "Children of the Night",
+"s": 0
+},
+{
+"t": "Said & Done",
+"s": 0
+},
+{
+"t": "Silent (When We Speak)",
+"s": 0
+},
+{
+"t": "I Love Myself and I Wanna Live",
+"s": 0
+},
+{
+"t": "This Is Why We Can't Have Nice Things",
+"s": 0
+},
+{
+"t": "We're Going to Hell... So Bring the Sunblock",
+"s": 0
+}
+]
+},
+"The Bouncing Souls": {
+"url": "https://www.setlist.fm/setlist/the-bouncing-souls/2024/hatfield-park-hatfield-england-2bab140e.html",
+"songs": [
+{
+"t": "¡Olé!",
+"s": 0
+},
+{
+"t": "Hopeless Romantic",
+"s": 0
+},
+{
+"t": "The Gold Song",
+"s": 0
+},
+{
+"t": "Sing Along Forever",
+"s": 0
+},
+{
+"t": "Kate Is Great",
+"s": 0
+},
+{
+"t": "Lean on Sheena",
+"s": 0,
+"n": "Avoid One Thing cover"
+},
+{
+"t": "The Something Special",
+"s": 0
+},
+{
+"t": "The Ballad of Johnny X",
+"s": 0
+},
+{
+"t": "Ten Stories High",
+"s": 0
+},
+{
+"t": "Here We Go",
+"s": 0
+},
+{
+"t": "Manthem",
+"s": 0
+},
+{
+"t": "East Coast! Fuck You!",
+"s": 0
+},
+{
+"t": "Gone",
+"s": 0
+},
+{
+"t": "True Believers",
+"s": 0
+}
+]
+},
+"Mad Caddies": {
+"url": "https://www.setlist.fm/setlist/mad-caddies/2024/hatfield-park-hatfield-england-3bab1410.html",
+"songs": [
+{
+"t": "The Dirge",
+"s": 0
+},
+{
+"t": "Backyard",
+"s": 0
+},
+{
+"t": "Palm Trees and Pines",
+"s": 0
+},
+{
+"t": "Leavin",
+"s": 0
+},
+{
+"t": "She",
+"s": 0,
+"n": "Green Day cover"
+},
+{
+"t": "Contraband",
+"s": 0
+},
+{
+"t": "Monkeys",
+"s": 0
+},
+{
+"t": "Road Rash",
+"s": 0
+},
+{
+"t": "Weird Beard",
+"s": 0
+},
+{
+"t": "Drinking for 11",
+"s": 0
+},
+{
+"t": "Baby",
+"s": 0
+}
+]
+},
+"Big D And The Kids Table": {
+"url": "https://www.setlist.fm/setlist/big-d-and-the-kids-table/2024/hatfield-park-hatfield-england-3bab141c.html",
+"songs": [
+{
+"t": "LA.X",
+"s": 0
+},
+{
+"t": "Souped-Up Vinyl",
+"s": 0
+},
+{
+"t": "Steady Riot",
+"s": 0
+},
+{
+"t": "Noise Complaint",
+"s": 0
+},
+{
+"t": "My Girlfriend's on Drugs",
+"s": 0
+},
+{
+"t": "Shining On",
+"s": 0
+},
+{
+"t": "Hell on Earth",
+"s": 0
+},
+{
+"t": "Little Bitch",
+"s": 0,
+"n": "The Specials cover"
+}
+]
+}
+}
 },
 {
 "date": "2024-04-26",
