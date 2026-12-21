@@ -148,7 +148,7 @@ gig(){
   sub.innerHTML=`${dt(g.date)}${g.end?` to ${dt(g.end)}`:""}<br><a href="${vq(g.venue,town(g.city))}">${esc(g.venue)}</a>${g.room?` (${esc(g.room)})`:""} · ${esc(g.city.replace(", England, United Kingdom",""))}${g.was?` <span class="was">then ${esc(g.was)}</span>`:""}`;
   const counts=new Map(bandCounts());
   const acts=g.bands.map((b,k)=>{const n=counts.get(b)||0;const role=fest?"":(k===0?"Headliner":"Support");
-    return `<a class="act${!fest&&k===0?" top":""}" href="${q(b)}"><span class="num">${k+1}</span><span class="aname">${esc(b)}${role?`<small>${role}</small>`:""}</span><span class="seen">${n>1?`Seen ${n}×`:(up&&!n?"":"")}</span></a>`;}).join("");
+    return `<a class="act${!fest&&k===0?" top":""}" href="${q(b)}"><span class="num">${k+1}</span><span class="aname">${esc(b)}${role?`<small>${role}</small>`:""}</span>${(()=>{const pr=ALL.filter(x=>x.date<g.date&&x.bands.includes(b)).length;return pr?`<span class="seen" title="Seen ${n}× in total">Seen ${pr}× before</span>`:"";})()}</a>`;}).join("");
   const sameVenue=ALL.filter(x=>x!==g&&x.venue===g.venue&&town(x.city)===town(g.city));
   const prev=ALL[i+1], next=ALL[i-1];
   const mini=x=>`<a class="mini" href="${gq(x)}"><b>${esc(x.festival?x.event:(x.bands[0]||x.event))}</b><span>${new Date(x.date+"T12:00:00").toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"})}</span></a>`;
