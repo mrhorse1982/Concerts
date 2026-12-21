@@ -45,7 +45,8 @@ function gigHTML(g,up){
     support=`<div class="support">${fest?(up?"Line-up":"Saw"):"with"} ${rest.slice(0,8).map(link).join(", ")}${more}</div>`;
   }
   const end=g.end?` · until ${+g.end.slice(8)} ${MONTHS[+g.end.slice(5,7)-1]}`:"";
-  const badge=fest?`<span class="event fest">Festival</span>`:g.event?`<span class="event">${esc(g.event)}</span>`:"";
+  const dd=g.date>todayISO?daysTo(g):null;
+  const badge=(fest?`<span class="event fest">Festival</span>`:g.event?`<span class="event">${esc(g.event)}</span>`:"")+(dd!==null?`<span class="event soon">${dd===1?"Tomorrow":dd<=60?"In "+dd+" days":"In "+Math.round(dd/7)+" weeks"}</span>`:"");
   return `<div class="gig${up?" up":""}" data-href="${gq(g)}">
     <div class="date"><div class="m">${MONTHS[m-1]}</div><div class="d">${+d}</div><div class="y">${y}</div></div>
     <div class="body"><div class="head"><a href="${gq(g)}">${esc(head)}</a>${badge}</div>${support}
@@ -62,6 +63,13 @@ function azList(entries){
 }
 
 const first=PAST[PAST.length-1].date.slice(0,4);
+const CHRON=PAST.slice().reverse();
+const gigNo=g=>CHRON.indexOf(g)+1;
+const ord=n=>n+(["th","st","nd","rd"][(n%100>10&&n%100<14)?0:n%10]||"th");
+const daysTo=g=>Math.round((new Date(g.date+"T12:00:00")-new Date(todayISO+"T12:00:00"))/864e5);
+const MILES=new Set([1,10,25,50,75,100,125,150,200]);
+const CITY={"Birmingham":[52.4862,-1.8904],"Blickling":[52.8124,1.2283],"Cambridge":[52.2053,0.1218],"Coventry":[52.4068,-1.5197],"Hatfield":[51.7634,-0.2259],"Leicester":[52.6369,-1.1398],"London":[51.5072,-0.1276],"Macclesfield":[53.2367,-2.3075],"Manchester":[53.4808,-2.2426],"Northampton":[52.2405,-0.9027],"Norwich":[52.6309,1.2974],"Nottingham":[52.9548,-1.1581],"Saffron Walden":[52.0226,0.2425],"Wolverhampton":[52.5862,-2.1288],"Sandringham":[52.8297,0.5139],"Wembley":[51.556,-0.2796],"Las Vegas":[36.1699,-115.1398],"Universal City":[34.1381,-118.3534],"Ħaż-Żebbuġ":[35.8717,14.4411]};
+function allSongs(){const m=new Map();PAST.slice().reverse().forEach(g=>{if(!g.sets)return;Object.entries(g.sets).forEach(([b,x])=>x.songs.forEach(t=>{if(/tape/i.test(t.n||""))return;const k=b+"|"+t.t.toLowerCase().replace(/[^a-z0-9]+/g," ").trim();let e=m.get(k);if(!e){e={t:t.t,b,gigs:[]};m.set(k,e);}if(!e.gigs.includes(g))e.gigs.push(g);}));});return [...m.values()].sort((x,y)=>y.gigs.length-x.gigs.length||x.b.localeCompare(y.b)||x.t.localeCompare(y.t));}
 const R={
 home(){
   const bc=bandCounts();
@@ -153,12 +161,33 @@ gig(){
   const prev=ALL[i+1], next=ALL[i-1];
   const mini=x=>`<a class="mini" href="${gq(x)}"><b>${esc(x.festival?x.event:(x.bands[0]||x.event))}</b><span>${new Date(x.date+"T12:00:00").toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"})}</span></a>`;
   $("app").innerHTML=`
-    <div class="gigtags">${up?`<span class="event">Coming up</span>`:""}${fest?`<span class="event fest">Festival</span>`:""}${!fest&&g.event?`<span class="event">${esc(g.event)}</span>`:""}</div>
+    <div class="gigtags">${up?`<span class="event soon">${daysTo(g)===1?"Tomorrow":"In "+daysTo(g)+" days"}</span>`:`<span class="event num">${ord(gigNo(g))} gig</span>`}${!up&&MILES.has(gigNo(g))?`<span class="event mile">🎉 Milestone: ${gigNo(g)===1?"my first gig":ord(gigNo(g))+" gig"}</span>`:""}${(()=>{const nw=g.bands.filter(b=>!ALL.some(x=>x.date<g.date&&x.bands.includes(b))).length;return nw?`<span class="event new">${nw} new act${nw==1?"":"s"} for me</span>`:"";})()}${fest?`<span class="event fest">Festival</span>`:""}${!fest&&g.event?`<span class="event">${esc(g.event)}</span>`:""}</div>
     <h2>${fest?(up?"Acts I'm seeing":"Acts I saw"):"Line-up"} <span class="count">${g.bands.length}</span></h2>
     <div class="acts">${acts}</div>
     ${setsHTML(g)}
     ${sameVenue.length?`<h2>More at ${esc(g.venue)} <span class="count">${sameVenue.length}</span></h2><div class="minis">${sameVenue.map(mini).join("")}</div>`:""}
     <div class="pager">${prev?`<a href="${gq(prev)}"><small>← Earlier gig</small><b>${esc(prev.festival?prev.event:(prev.bands[0]||prev.event))}</b></a>`:"<span></span>"}${next?`<a class="r" href="${gq(next)}"><small>Later gig →</small><b>${esc(next.festival?next.event:(next.bands[0]||next.event))}</b></a>`:""}</div>`;
+},
+songs(){
+  const S=allSongs(), total=S.reduce((n,s)=>n+s.gigs.length,0);
+  const row=s=>`<div class="song"><div class="st"><b>${esc(s.t)}</b><a href="${q(s.b)}">${esc(s.b)}</a></div><div class="sg">${s.gigs.map(g=>`<a href="${gq(g)}">${new Date(g.date+"T12:00:00").toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"})}</a>`).join("")}</div><span class="sn">${s.gigs.length}×</span></div>`;
+  $("app").innerHTML=`<div class="stats"><div class="stat"><b>${total}</b><small>Songs heard live</small></div><div class="stat"><b>${S.length}</b><small>Different songs</small></div><div class="stat"><b>${new Set(S.map(s=>s.b)).size}</b><small>Acts with setlists</small></div><div class="stat"><b>${PAST.filter(g=>g.sets).length}</b><small>Gigs with setlists</small></div></div>
+  <h2>Heard most often</h2><div class="songs">${S.filter(s=>s.gigs.length>1).slice(0,20).map(row).join("")}</div>
+  <div class="controls" style="margin-top:24px"><input type="search" id="sq" placeholder="Search every song I've heard live…" aria-label="Search songs"></div><h2>All songs <span class="count" id="scnt"></span></h2><div class="songs" id="slist"></div>`;
+  const inp=$("sq"),draw=()=>{const v=inp.value.trim().toLowerCase();const L=S.filter(s=>!v||(s.t+" "+s.b).toLowerCase().includes(v)).sort((x,y)=>x.t.localeCompare(y.t));$("scnt").textContent=L.length;$("slist").innerHTML=L.length?L.map(row).join(""):`<div class="empty">No songs match.</div>`;};
+  inp.addEventListener("input",draw);draw();
+},
+map(){
+  const byCity=new Map();PAST.forEach(g=>{const c=town(g.city);if(!byCity.has(c))byCity.set(c,{c,country:g.city.split(",").pop().trim(),gigs:[]});byCity.get(c).gigs.push(g);});
+  const cities=[...byCity.values()].sort((a,b)=>b.gigs.length-a.gigs.length);
+  const uk=cities.filter(c=>c.country==="United Kingdom"), abroad=cities.filter(c=>c.country!=="United Kingdom");
+  const pop=c=>{const v=tally(c.gigs,g=>[g.venue]);return `<b>${esc(c.c)}</b> · ${c.gigs.length} gig${c.gigs.length==1?"":"s"}<br>${v.map(([n,k])=>`<a href="${vq(n,c.c)}">${esc(n)}</a> (${k})`).join("<br>")}`;};
+  $("app").innerHTML=`<div id="map" class="mapbox"></div>${abroad.length?`<h2>Abroad <span class="count">${abroad.length}</span></h2><div class="minis">${abroad.map(c=>`<a class="mini" href="${q(c.c)}"><b>${esc(c.c)}</b><span>${esc(c.country)} · ${c.gigs.length} gig${c.gigs.length==1?"":"s"}</span></a>`).join("")}</div>`:""}<h2>All towns &amp; cities</h2>${bars(cities.map(c=>[c.c,c.gigs.length]),q)}`;
+  if(!window.L){$("map").innerHTML=`<div class="empty">The map couldn't load.</div>`;return;}
+  const m=L.map("map",{scrollWheelZoom:false}).fitBounds([[50.9,-3.2],[53.6,1.6]]);
+  L.tileLayer("https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png",{attribution:"&copy; OpenStreetMap &copy; CARTO",maxZoom:18}).addTo(m);
+  const max=uk[0]?uk[0].gigs.length:1;
+  uk.forEach(c=>{const p=CITY[c.c];if(!p)return;L.circleMarker(p,{radius:7+Math.sqrt(c.gigs.length/max)*22,color:"#ffc247",weight:2,fillColor:"#ff4d5e",fillOpacity:.55}).addTo(m).bindPopup(pop(c)).bindTooltip(`${c.c}: ${c.gigs.length}`);});
 },
 stats(){
   const yc=new Map(tally(PAST,g=>[g.date.slice(0,4)])), lastY=+todayISO.slice(0,4), max=Math.max(...yc.values());
