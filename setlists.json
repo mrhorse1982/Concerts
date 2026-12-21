@@ -3084,6 +3084,52 @@
      "s": 1
     }
    ]
+  },
+  "Madina Lake": {
+   "url": "https://www.setlist.fm/setlist/madina-lake/2008/carling-academy-birmingham-england-13f5596d.html",
+   "songs": [
+    {
+     "t": "The Auspice",
+     "s": 0,
+     "n": "played from tape"
+    },
+    {
+     "t": "Adalia",
+     "s": 0
+    },
+    {
+     "t": "One Last Kiss",
+     "s": 0
+    },
+    {
+     "t": "Now or Never",
+     "s": 0
+    },
+    {
+     "t": "House of Cards",
+     "s": 0
+    },
+    {
+     "t": "Me vs. the World",
+     "s": 0
+    },
+    {
+     "t": "Stars",
+     "s": 0
+    },
+    {
+     "t": "Here I Stand",
+     "s": 0
+    },
+    {
+     "t": "True Love",
+     "s": 0
+    },
+    {
+     "t": "Pandora",
+     "s": 0
+    }
+   ]
   }
  },
  "2007-09-24-incubus": {
@@ -3307,6 +3353,50 @@
      "s": 1
     }
    ]
+  },
+  "Every Time I Die": {
+   "url": "https://www.setlist.fm/setlist/every-time-i-die/2005/carling-apollo-manchester-manchester-england-73ea023d.html",
+   "songs": [
+    {
+     "t": "Apocalypse Now and Then",
+     "s": 0
+    },
+    {
+     "t": "Champing at the Bit",
+     "s": 0
+    },
+    {
+     "t": "Kill the Music",
+     "s": 0
+    },
+    {
+     "t": "Easy Tiger",
+     "s": 0
+    },
+    {
+     "t": "The New Black",
+     "s": 0
+    },
+    {
+     "t": "I Been Gone a Long Time",
+     "s": 0
+    }
+   ],
+   "partial": true
+  },
+  "Drive By": {
+   "url": "https://www.setlist.fm/setlist/drive-by/2005/carling-apollo-manchester-manchester-england-43972b4b.html",
+   "songs": [
+    {
+     "t": "Blueprint",
+     "s": 0
+    },
+    {
+     "t": "Once in a While",
+     "s": 0
+    }
+   ],
+   "partial": true
   }
  }
 }
