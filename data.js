@@ -1714,7 +1714,7 @@ window.GIGS=[
 {
 "date": "2024-05-25",
 "end": null,
-"event": "Slam Dunk Festival 2024",
+"event": "Slam Dunk Festival South 2024",
 "bands": [
 "You Me At Six",
 "The All-American Rejects",
@@ -1730,7 +1730,7 @@ window.GIGS=[
 "venue": "Hatfield Park",
 "city": "Hatfield, England, United Kingdom",
 "festival": true,
-"id": "2024-05-25-slam-dunk-festival-2024"
+"id": "2024-05-25-slam-dunk-festival-south-2024"
 },
 {
 "date": "2024-04-26",
