@@ -4962,7 +4962,170 @@ window.GIGS=[
 "venue": "Earls Court",
 "city": "London, England, United Kingdom",
 "festival": true,
-"id": "2008-05-10-give-it-a-name-2008-saturday"
+"id": "2008-05-10-give-it-a-name-2008-saturday",
+"sets": {
+"All Time Low": {
+"url": "https://www.setlist.fm/setlist/all-time-low/2008/earls-court-london-england-43d647df.html",
+"songs": [
+{
+"t": "Six Feet Under the Stars",
+"s": 0
+},
+{
+"t": "Let It Roll",
+"s": 0
+},
+{
+"t": "The Beach",
+"s": 0
+},
+{
+"t": "Shameless",
+"s": 0
+},
+{
+"t": "Coffee Shop Soundtrack",
+"s": 0
+},
+{
+"t": "Poppin' Champagne",
+"s": 0
+},
+{
+"t": "Jasey Rae",
+"s": 0
+},
+{
+"t": "Dear Maria, Count Me In",
+"s": 0
+}
+]
+},
+"Plain White T's": {
+"url": "https://www.setlist.fm/setlist/plain-white-ts/2008/earls-court-london-england-5bd6476c.html",
+"songs": [
+{
+"t": "Hate (I Really Don't Like You)",
+"s": 0
+},
+{
+"t": "Revenge",
+"s": 0
+},
+{
+"t": "Friends Don't Let Friends Dial Drunk",
+"s": 0
+},
+{
+"t": "You and Me",
+"s": 0
+},
+{
+"t": "Write You a Song",
+"s": 0
+},
+{
+"t": "So Damn Clever",
+"s": 0
+},
+{
+"t": "Figure It Out",
+"s": 0
+},
+{
+"t": "Take Me Away",
+"s": 0
+},
+{
+"t": "Hey There Delilah",
+"s": 0
+},
+{
+"t": "Our Time Now",
+"s": 0
+}
+]
+},
+"Alkaline Trio": {
+"url": "https://www.setlist.fm/setlist/alkaline-trio/2008/earls-court-london-england-1bd6a578.html",
+"songs": [
+{
+"t": "How the Hell Did We Get Here?",
+"s": 0,
+"n": "Matt Skiba and the Sekrets song"
+},
+{
+"t": "We've Had Enough",
+"s": 0
+},
+{
+"t": "Stupid Kid",
+"s": 0
+},
+{
+"t": "In Vein",
+"s": 0
+},
+{
+"t": "Time to Waste",
+"s": 0
+},
+{
+"t": "I Lied My Face Off",
+"s": 0
+},
+{
+"t": "Private Eye",
+"s": 0
+},
+{
+"t": "Help Me",
+"s": 0
+},
+{
+"t": "She Took Him to the Lake",
+"s": 0
+}
+]
+},
+"Finch": {
+"url": "https://www.setlist.fm/setlist/finch/2008/earls-court-london-england-43d647db.html",
+"songs": [
+{
+"t": "Worms of the Earth",
+"s": 0
+},
+{
+"t": "Letters to You",
+"s": 0
+},
+{
+"t": "Daylight",
+"s": 0
+},
+{
+"t": "Ink",
+"s": 0
+},
+{
+"t": "Grey Matter",
+"s": 0
+},
+{
+"t": "Brother Bleed Brother",
+"s": 0
+},
+{
+"t": "Stay With Me",
+"s": 0
+},
+{
+"t": "What It Is to Burn",
+"s": 0
+}
+]
+}
+}
 },
 {
 "date": "2008-02-19",
