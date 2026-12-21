@@ -2143,8 +2143,7 @@ window.GIGS=[
 ],
 "venue": "Crystal Palace Park",
 "city": "London, England, United Kingdom",
-"festival": true,
-"id": "2023-08-04-south-facing-2023"
+"id": "2023-08-04-primal-scream"
 },
 {
 "date": "2023-07-20",
