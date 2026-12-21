@@ -29,7 +29,7 @@ function setsHTML(g){
     const parts=[];x.songs.forEach(t=>{(parts[t.s||0]=parts[t.s||0]||[]).push(t);});
     let n=0;const body=parts.map((p,k)=>p?`${k||lab.length?`<div class="setpart">${esc(lab[k]||(k===1?"Encore":"Encore "+k))}</div>`:""}<ol start="${n+1}">${p.map(t=>{n++;if(t.w)guests.push({b,t:t.t,w:t.w});
       return `<li>${esc(t.t)}${t.w?` <span class="guest">with ${esc(t.w)}</span>`:""}${t.n?` <span class="snote">${esc(t.n)}</span>`:""}</li>`;}).join("")}</ol>`:"").join("");
-    return `<div class="setlist"><h3>${esc(b)} <span class="count">${x.songs.length} song${x.songs.length==1?"":"s"}</span></h3>${x.partial?`<p class="snote">Only part of this setlist is known.</p>`:""}${body}<a class="src" href="${esc(x.url)}" target="_blank" rel="noopener">Source: setlist.fm ↗</a></div>`;}).join("");
+    return `<div class="setlist"><h3>${esc(b)} <span class="count">${x.songs.length} song${x.songs.length==1?"":"s"}</span></h3>${x.partial?`<p class="snote">Only part of this setlist is known.</p>`:""}${body}<a class="src" href="${esc(x.url)}" target="_blank" rel="noopener">Source: ${x.url.includes("setlist.fm")?"setlist.fm":new URL(x.url).hostname.replace(/^www\./,"")} ↗</a></div>`;}).join("");
   const gh=guests.length?`<h2>Guest appearances <span class="count">${guests.length}</span></h2><div class="guests">${guests.map(x=>`<div class="gst"><b>${esc(x.w)}</b><span>joined ${esc(x.b)} for “${esc(x.t)}”</span></div>`).join("")}</div>`:"";
   return gh+`<h2>Setlist${names.length>1?"s":""}</h2><div class="setlists">${blocks}</div>`;
 }

@@ -4688,6 +4688,548 @@
      "s": 0
     }
    ]
+  },
+  "Paramore": {
+   "url": "https://www.setlist.fm/setlist/paramore/2008/earls-court-london-england-13d6a579.html",
+   "songs": [
+    {
+     "t": "Let the Flames Begin",
+     "s": 0
+    },
+    {
+     "t": "Emergency",
+     "s": 0
+    },
+    {
+     "t": "Stop This Song (Love Sick Melody)",
+     "s": 0
+    },
+    {
+     "t": "Here We Go Again",
+     "s": 0
+    },
+    {
+     "t": "That's What You Get",
+     "s": 0
+    },
+    {
+     "t": "Pressure",
+     "s": 0
+    },
+    {
+     "t": "Miracle",
+     "s": 0
+    },
+    {
+     "t": "For a Pessimist, I'm Pretty Optimistic",
+     "s": 0
+    },
+    {
+     "t": "When It Rains",
+     "s": 0
+    },
+    {
+     "t": "Crushcrushcrush",
+     "s": 0
+    },
+    {
+     "t": "Born for This",
+     "s": 0
+    },
+    {
+     "t": "Misery Business",
+     "s": 0
+    }
+   ]
+  },
+  "Cobra Starship": {
+   "url": "https://www.setlist.fm/setlist/cobra-starship/2008/earls-court-london-england-43d647d7.html",
+   "songs": [
+    {
+     "t": "The City Is at War",
+     "s": 0
+    },
+    {
+     "t": "Kiss My Sass",
+     "s": 0
+    },
+    {
+     "t": "Smile for the Paparazzi",
+     "s": 0
+    },
+    {
+     "t": "Send My Love to the Dancefloor, I'll See You in Hell (Hey Mister DJ)",
+     "s": 0
+    },
+    {
+     "t": "The Church of Hot Addiction",
+     "s": 0
+    },
+    {
+     "t": "Prostitution Is the World's Oldest Profession (And I, Dear Madame, Am a Professional)",
+     "s": 0
+    },
+    {
+     "t": "Guilty Pleasure",
+     "s": 0
+    },
+    {
+     "t": "Bring It (Snakes on a Plane)",
+     "s": 0,
+     "w": "Alex Gaskarth (All Time Low)"
+    }
+   ]
+  }
+ },
+ "2008-05-11-give-it-a-name-2008-sunday": {
+  "Thirty Seconds to Mars": {
+   "url": "https://www.setlist.fm/setlist/thirty-seconds-to-mars/2008/earls-court-london-england-23d60c67.html",
+   "songs": [
+    {
+     "t": "Carmina Burana: O Fortuna",
+     "s": 0,
+     "n": "played from tape"
+    },
+    {
+     "t": "A Beautiful Lie",
+     "s": 0
+    },
+    {
+     "t": "Battle of One",
+     "s": 0
+    },
+    {
+     "t": "Buddha for Mary",
+     "s": 0
+    },
+    {
+     "t": "From Yesterday",
+     "s": 0
+    },
+    {
+     "t": "Never Forget",
+     "s": 0
+    },
+    {
+     "t": "The Story",
+     "s": 0
+    },
+    {
+     "t": "Savior",
+     "s": 0
+    },
+    {
+     "t": "Attack",
+     "s": 0
+    },
+    {
+     "t": "A Modern Myth",
+     "s": 0
+    },
+    {
+     "t": "The Kill (Bury Me)",
+     "s": 0
+    },
+    {
+     "t": "The Fantasy",
+     "s": 0
+    }
+   ]
+  },
+  "You Me At Six": {
+   "url": "https://www.setlist.fm/setlist/you-me-at-six/2008/earls-court-london-england-4bcf1702.html",
+   "songs": [
+    {
+     "t": "Jealous Minds Think Alike",
+     "s": 0
+    },
+    {
+     "t": "You've Made Your Bed (So Sleep in It)",
+     "s": 0
+    },
+    {
+     "t": "Gossip",
+     "s": 0
+    },
+    {
+     "t": "This Turbulence Is Beautiful",
+     "s": 0
+    },
+    {
+     "t": "If I Were in Your Shoes",
+     "s": 0
+    },
+    {
+     "t": "Save It for the Bedroom",
+     "s": 0
+    },
+    {
+     "t": "The Rumour",
+     "s": 0
+    }
+   ]
+  },
+  "Billy Talent": {
+   "url": "https://www.setlist.fm/setlist/billy-talent/2008/earls-court-london-england-3d72537.html",
+   "songs": [
+    {
+     "t": "This Is How It Goes",
+     "s": 0
+    },
+    {
+     "t": "Devil in a Midnight Mass",
+     "s": 0
+    },
+    {
+     "t": "This Suffering",
+     "s": 0
+    },
+    {
+     "t": "Line & Sinker",
+     "s": 0
+    },
+    {
+     "t": "The Ex",
+     "s": 0
+    },
+    {
+     "t": "Try Honesty",
+     "s": 0
+    },
+    {
+     "t": "Surrender",
+     "s": 0
+    },
+    {
+     "t": "Perfect World",
+     "s": 0
+    },
+    {
+     "t": "Fallen Leaves",
+     "s": 0
+    },
+    {
+     "t": "Red Flag",
+     "s": 0,
+     "w": "Justin Sane (Anti-Flag)"
+    }
+   ]
+  },
+  "Anti-Flag": {
+   "url": "https://www.setlist.fm/setlist/antiflag/2008/earls-court-london-england-5bcf170c.html",
+   "songs": [
+    {
+     "t": "Die for the Government",
+     "s": 0
+    }
+   ],
+   "partial": true
+  },
+  "Glassjaw": {
+   "url": "https://www.setlist.fm/setlist/glassjaw/2008/earls-court-london-england-73d946a5.html",
+   "songs": [
+    {
+     "t": "You Think You're (John Fucking Lennon)",
+     "s": 0
+    },
+    {
+     "t": "Tip Your Bartender",
+     "s": 0
+    },
+    {
+     "t": "Mu Empire",
+     "s": 0
+    },
+    {
+     "t": "Star Above My Bed",
+     "s": 0
+    },
+    {
+     "t": "Ape Dos Mil",
+     "s": 0
+    },
+    {
+     "t": "Motel of the White Locust",
+     "s": 0
+    },
+    {
+     "t": "The Gillette Cavalcade of Sports",
+     "s": 0
+    },
+    {
+     "t": "Pink Roses",
+     "s": 0
+    },
+    {
+     "t": "Siberian Kiss",
+     "s": 0
+    }
+   ]
+  }
+ },
+ "2023-07-20-bluedot-festival-2023": {
+  "Django Django": {
+   "url": "https://www.setlist.fm/setlist/django-django/2023/jodrell-bank-observatory-lower-withington-england-53a4bbb5.html",
+   "songs": [
+    {
+     "t": "Default",
+     "s": 0
+    },
+    {
+     "t": "Hail Bop",
+     "s": 0
+    },
+    {
+     "t": "Slipstream",
+     "s": 0
+    }
+   ],
+   "partial": true
+  },
+  "Róisín Murphy": {
+   "url": "https://www.setlist.fm/setlist/roisin-murphy/2023/jodrell-bank-observatory-lower-withington-england-4ba4bbb6.html",
+   "songs": [
+    {
+     "t": "Can't Replicate",
+     "s": 0
+    },
+    {
+     "t": "Something More",
+     "s": 0
+    },
+    {
+     "t": "CooCool",
+     "s": 0
+    },
+    {
+     "t": "The Universe",
+     "s": 0
+    },
+    {
+     "t": "Overpowered",
+     "s": 0
+    },
+    {
+     "t": "Let Me Know",
+     "s": 0
+    },
+    {
+     "t": "Incapable",
+     "s": 0
+    },
+    {
+     "t": "The Time Is Now",
+     "s": 0,
+     "n": "Moloko song"
+    },
+    {
+     "t": "Fader",
+     "s": 0
+    },
+    {
+     "t": "Sing It Back",
+     "s": 0,
+     "n": "Moloko song"
+    },
+    {
+     "t": "Ramalama (Bang Bang)",
+     "s": 0
+    },
+    {
+     "t": "You Knew",
+     "s": 0
+    },
+    {
+     "t": "Murphy's Law",
+     "s": 0
+    }
+   ]
+  },
+  "Leftfield": {
+   "url": "https://www.setlist.fm/setlist/leftfield/2023/jodrell-bank-observatory-lower-withington-england-5ba4bbac.html",
+   "songs": [
+    {
+     "t": "Pulse",
+     "s": 0
+    },
+    {
+     "t": "Making a Difference",
+     "s": 0
+    },
+    {
+     "t": "Rapture 16",
+     "s": 0
+    },
+    {
+     "t": "Release the Pressure",
+     "s": 0
+    },
+    {
+     "t": "Afrika Shox",
+     "s": 0
+    },
+    {
+     "t": "This Is What We Do",
+     "s": 0
+    },
+    {
+     "t": "Power of Listening",
+     "s": 0
+    },
+    {
+     "t": "Accumulator",
+     "s": 0
+    },
+    {
+     "t": "Melt",
+     "s": 0
+    },
+    {
+     "t": "Song of Life",
+     "s": 0
+    },
+    {
+     "t": "Phat Planet",
+     "s": 0
+    }
+   ]
+  }
+ },
+ "2025-07-06-godiva-festival-2025": {
+  "Ocean Colour Scene": {
+   "url": "https://www.setlist.fm/setlist/ocean-colour-scene/2025/war-memorial-park-coventry-england-1b4519b8.html",
+   "songs": [
+    {
+     "t": "Green Onions",
+     "s": 0,
+     "n": "intro tape, Booker T. & the MG's"
+    },
+    {
+     "t": "The Circle",
+     "s": 0
+    },
+    {
+     "t": "You've Got It Bad",
+     "s": 0
+    },
+    {
+     "t": "One for the Road",
+     "s": 0
+    },
+    {
+     "t": "Fleeting Mind",
+     "s": 0
+    },
+    {
+     "t": "July",
+     "s": 0
+    },
+    {
+     "t": "Profit in Peace",
+     "s": 0,
+     "w": "Lynval Golding (The Specials)"
+    },
+    {
+     "t": "Go to Sea",
+     "s": 0
+    },
+    {
+     "t": "Get Away",
+     "s": 0
+    },
+    {
+     "t": "Robin Hood",
+     "s": 0
+    },
+    {
+     "t": "The Riverboat Song",
+     "s": 0
+    },
+    {
+     "t": "Better Day",
+     "s": 0
+    },
+    {
+     "t": "Get Blown Away",
+     "s": 0
+    },
+    {
+     "t": "Travellers Tune",
+     "s": 0
+    },
+    {
+     "t": "Hundred Mile High City",
+     "s": 0
+    },
+    {
+     "t": "The Day We Caught the Train",
+     "s": 0
+    }
+   ]
+  }
+ },
+ "2023-08-04-primal-scream": {
+  "Primal Scream": {
+   "url": "https://radiox.co.uk/artists/primal-scream/setlist-review-south-facing-festival-4th-aug",
+   "songs": [
+    {
+     "t": "Movin' On Up",
+     "s": 0,
+     "n": "with a gospel choir"
+    },
+    {
+     "t": "Can't Go Back",
+     "s": 0
+    },
+    {
+     "t": "2013",
+     "s": 0
+    },
+    {
+     "t": "Sideman",
+     "s": 0
+    },
+    {
+     "t": "Deep Hit of Morning Sun",
+     "s": 0
+    },
+    {
+     "t": "Big Jet Plane",
+     "s": 0
+    },
+    {
+     "t": "Free",
+     "s": 0
+    },
+    {
+     "t": "It's Alright, It's OK",
+     "s": 0
+    },
+    {
+     "t": "Suicide Bomb",
+     "s": 0
+    },
+    {
+     "t": "Come Together",
+     "s": 0
+    },
+    {
+     "t": "Jailbird",
+     "s": 0
+    },
+    {
+     "t": "Loaded",
+     "s": 0
+    },
+    {
+     "t": "Country Girl",
+     "s": 0
+    },
+    {
+     "t": "Rocks",
+     "s": 0
+    }
+   ]
   }
  }
 }
