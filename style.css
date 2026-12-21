@@ -177,3 +177,5 @@ a.mini span{color:var(--muted);font-size:.85rem}
 .otd h2{margin-top:40px}
 .otd .otd-ago{font-size:.72rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--accent2);margin:14px 0 -4px 2px}
 .otd .gig{border-color:#ffc24766;box-shadow:0 0 0 1px #ffc24722,0 12px 40px #ffc24714}
+a.backbtn{display:inline-flex;align-items:center;gap:6px;margin:-28px 0 18px;padding:7px 14px;border-radius:999px;background:#ffffff0f;border:1px solid var(--line);color:var(--text);text-decoration:none;font-size:.9rem;font-weight:600;transition:background .15s,border-color .15s}
+a.backbtn:hover{background:#ffc2471f;border-color:#ffc24766;color:var(--accent2)}

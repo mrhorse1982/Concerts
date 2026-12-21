@@ -166,6 +166,15 @@ stats(){
   <div class="card"><h3>Top towns &amp; cities</h3>${bars(cityCounts().slice(0,10),q)}</div>`;
 }};
 (R[page]||R.home)();
+(function(){
+  if(page==="home")return;
+  const hero=document.querySelector("header.hero .wrap");if(!hero)return;
+  let same=false;try{same=document.referrer&&new URL(document.referrer).origin===location.origin&&document.referrer!==location.href;}catch(e){}
+  const b=document.createElement("a");b.className="backbtn";b.href=same?document.referrer:ROOT+(page==="gig"?"gigs.html":"index.html");
+  b.innerHTML="← Back";
+  b.addEventListener("click",e=>{if(same&&history.length>1){e.preventDefault();history.back();}});
+  hero.prepend(b);
+})();
 document.querySelectorAll("nav.top a.link").forEach(a=>{if(a.dataset.p===page)a.classList.add("on");});
 document.addEventListener("click",e=>{const m=e.target.closest("[data-more]");if(m){m.nextElementSibling.hidden=false;m.remove();return;}if(e.target.closest("a,button"))return;const c=e.target.closest(".gig[data-href]");if(c)location.href=c.dataset.href;});
 })();
