@@ -939,8 +939,7 @@ window.GIGS=[
 ],
 "venue": "Audley End House & Gardens",
 "city": "Saffron Walden, England, United Kingdom",
-"festival": true,
-"id": "2025-08-03-heritage-live-2025"
+"id": "2025-08-03-underworld"
 },
 {
 "date": "2025-08-01",
@@ -953,8 +952,7 @@ window.GIGS=[
 ],
 "venue": "Audley End House & Gardens",
 "city": "Saffron Walden, England, United Kingdom",
-"festival": true,
-"id": "2025-08-01-heritage-live-2025"
+"id": "2025-08-01-roger-daltrey"
 },
 {
 "date": "2025-07-06",
