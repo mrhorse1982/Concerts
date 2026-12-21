@@ -6888,5 +6888,249 @@
     }
    ]
   }
+ },
+ "2025-08-01-roger-daltrey": {
+  "Roger Daltrey": {
+   "url": "https://www.setlist.fm/setlist/roger-daltrey/2025/audley-end-house-saffron-walden-england-5b42b7b8.html",
+   "songs": [
+    {
+     "t": "Let My Love Open the Door",
+     "s": 0,
+     "n": "Pete Townshend song"
+    },
+    {
+     "t": "Who Are You",
+     "s": 0
+    },
+    {
+     "t": "Freedom Ride",
+     "s": 0,
+     "n": "Largo cover"
+    },
+    {
+     "t": "The Kids Are Alright",
+     "s": 0
+    },
+    {
+     "t": "Squeeze Box",
+     "s": 0
+    },
+    {
+     "t": "Waiting for a Friend",
+     "s": 0
+    },
+    {
+     "t": "Days of Light",
+     "s": 0
+    },
+    {
+     "t": "Giving It All Away",
+     "s": 0,
+     "n": "Leo Sayer cover"
+    },
+    {
+     "t": "The Boy in the Bubble",
+     "s": 0,
+     "n": "Paul Simon cover"
+    },
+    {
+     "t": "Substitute",
+     "s": 0
+    },
+    {
+     "t": "Won't Get Fooled Again",
+     "s": 0
+    },
+    {
+     "t": "Going Mobile",
+     "s": 0,
+     "w": "Simon Townshend, on lead vocals"
+    },
+    {
+     "t": "As Long as I Have You",
+     "s": 0,
+     "n": "Garnet Mimms cover"
+    },
+    {
+     "t": "Have You Ever Seen the Rain?",
+     "s": 0,
+     "n": "Creedence Clearwater Revival cover"
+    },
+    {
+     "t": "Without Your Love",
+     "s": 0,
+     "n": "Billy Nicholls cover"
+    },
+    {
+     "t": "Baba O'Riley",
+     "s": 0
+    }
+   ]
+  },
+  "Cast": {
+   "url": "https://www.setlist.fm/setlist/cast/2025/audley-end-house-saffron-walden-england-5342b7bd.html",
+   "songs": [
+    {
+     "t": "Free Me",
+     "s": 0
+    },
+    {
+     "t": "Sandstorm",
+     "s": 0
+    },
+    {
+     "t": "Finetime",
+     "s": 0
+    },
+    {
+     "t": "Guiding Star",
+     "s": 0
+    },
+    {
+     "t": "Alright",
+     "s": 0
+    }
+   ],
+   "partial": true
+  },
+  "Ocean Colour Scene": {
+   "url": "https://www.setlist.fm/setlist/ocean-colour-scene/2025/audley-end-house-saffron-walden-england-358b5bb.html",
+   "songs": [
+    {
+     "t": "Robin Hood / Live Forever",
+     "s": 0
+    },
+    {
+     "t": "The Circle",
+     "s": 0
+    },
+    {
+     "t": "July",
+     "s": 0
+    },
+    {
+     "t": "The Riverboat Song",
+     "s": 0
+    },
+    {
+     "t": "Hundred Mile High City",
+     "s": 0
+    },
+    {
+     "t": "The Day We Caught the Train",
+     "s": 0
+    }
+   ],
+   "partial": true
+  }
+ },
+ "2025-08-03-underworld": {
+  "Underworld": {
+   "url": "https://www.setlist.fm/setlist/underworld/2025/audley-end-house-saffron-walden-england-43586fb3.html",
+   "songs": [
+    {
+     "t": "Gene Pool",
+     "s": 0
+    },
+    {
+     "t": "Confusion the Waitress",
+     "s": 0
+    },
+    {
+     "t": "Low Burn",
+     "s": 0
+    },
+    {
+     "t": "Dirty Epic",
+     "s": 0
+    },
+    {
+     "t": "Techno Shinkansen",
+     "s": 0
+    },
+    {
+     "t": "Push Upstairs",
+     "s": 0
+    },
+    {
+     "t": "Kittens",
+     "s": 0
+    },
+    {
+     "t": "Juanita 2022",
+     "s": 0
+    },
+    {
+     "t": "Pearl's Girl (Tin There)",
+     "s": 0
+    },
+    {
+     "t": "Jumbo",
+     "s": 0
+    },
+    {
+     "t": "Denver Luna",
+     "s": 0
+    },
+    {
+     "t": "S T A R",
+     "s": 0
+    },
+    {
+     "t": "Pearl's Girl",
+     "s": 0
+    },
+    {
+     "t": "Dark & Long (Dark Train)",
+     "s": 0
+    },
+    {
+     "t": "Two Months Off",
+     "s": 0
+    },
+    {
+     "t": "Cowgirl",
+     "s": 0
+    },
+    {
+     "t": "and the colour red",
+     "s": 0
+    },
+    {
+     "t": "King of Snake",
+     "s": 0
+    },
+    {
+     "t": "Border Country",
+     "s": 0
+    },
+    {
+     "t": "Arp12",
+     "s": 0
+    },
+    {
+     "t": "Moaner",
+     "s": 0
+    },
+    {
+     "t": "Born Slippy .NUXX",
+     "s": 0
+    }
+   ]
+  },
+  "Simian Mobile Disco": {
+   "url": "https://www.setlist.fm/setlist/simian-mobile-disco/2025/audley-end-house-saffron-walden-england-6b424afa.html",
+   "songs": [
+    {
+     "t": "Sweet Harmony",
+     "s": 0
+    },
+    {
+     "t": "War Pigs",
+     "s": 0
+    }
+   ],
+   "partial": true
+  }
  }
 }
