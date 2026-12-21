@@ -179,3 +179,17 @@ a.mini span{color:var(--muted);font-size:.85rem}
 .otd .gig{border-color:#ffc24766;box-shadow:0 0 0 1px #ffc24722,0 12px 40px #ffc24714}
 a.backbtn{display:inline-flex;align-items:center;gap:6px;margin:-28px 0 18px;padding:7px 14px;border-radius:999px;background:#ffffff0f;border:1px solid var(--line);color:var(--text);text-decoration:none;font-size:.9rem;font-weight:600;transition:background .15s,border-color .15s}
 a.backbtn:hover{background:#ffc2471f;border-color:#ffc24766;color:var(--accent2)}
+/* setlists + guests */
+.setlists{display:grid;gap:12px}
+.setlist{background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:var(--radius);padding:14px 18px}
+.setlist h3{margin:0 0 6px;font-size:1.05rem}
+.setlist ol{margin:4px 0 8px;padding-left:2.2em;columns:2 260px;column-gap:28px}
+.setlist li{padding:2px 0;break-inside:avoid}
+.setlist li::marker{color:var(--muted);font-size:.85em}
+.setpart{margin-top:10px;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent2);font-weight:700}
+.guest{display:inline-block;font-size:.8rem;color:#16131c;background:var(--accent2);border-radius:999px;padding:0 8px;margin-left:4px;font-weight:600}
+.snote{color:var(--muted);font-size:.85rem;font-style:italic}
+.setlist .src{font-size:.82rem;color:var(--muted)}
+.guests{display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+.gst{background:var(--chip);border:1px solid var(--line);border-left:3px solid var(--accent2);border-radius:10px;padding:10px 14px}
+.gst b{display:block}.gst span{color:var(--muted);font-size:.9rem}

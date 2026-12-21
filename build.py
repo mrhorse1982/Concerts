@@ -14,7 +14,11 @@ for g in rows:
 ids = [g["id"] for g in rows]
 assert len(ids) == len(set(ids)), "duplicate gig ids"
 json.dump(rows, open("concerts.json", "w"), ensure_ascii=False, indent=1)
-open("data.js", "w").write("window.GIGS=" + json.dumps(rows, ensure_ascii=False, indent=0) + ";\n")
+sets = json.load(open("setlists.json")) if os.path.exists("setlists.json") else {}
+unknown = set(sets) - set(ids)
+assert not unknown, f"setlists.json has unknown gig ids: {unknown}"
+out = [dict(g, sets=sets[g["id"]]) if g["id"] in sets else g for g in rows]
+open("data.js", "w").write("window.GIGS=" + json.dumps(out, ensure_ascii=False, indent=0) + ";\n")
 
 ver = hashlib.md5(b"".join(open(f, "rb").read() for f in ["data.js", "app.js", "style.css"])).hexdigest()[:8]
 def bust(h):

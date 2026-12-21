@@ -21,6 +21,18 @@ const bandCounts=()=>tally(PAST,g=>[...new Set(g.bands)]);
 const venueCounts=()=>tally(PAST,g=>[vkey(g)]);
 const cityCounts=()=>tally(PAST,g=>[town(g.city)]);
 
+function setsHTML(g){
+  if(!g.sets)return "";
+  const names=Object.keys(g.sets).sort((x,y)=>g.bands.indexOf(x)-g.bands.indexOf(y));
+  const guests=[];
+  const blocks=names.map(b=>{const x=g.sets[b],lab=x.labels||[];
+    const parts=[];x.songs.forEach(t=>{(parts[t.s||0]=parts[t.s||0]||[]).push(t);});
+    let n=0;const body=parts.map((p,k)=>p?`${k||lab.length?`<div class="setpart">${esc(lab[k]||(k===1?"Encore":"Encore "+k))}</div>`:""}<ol start="${n+1}">${p.map(t=>{n++;if(t.w)guests.push({b,t:t.t,w:t.w});
+      return `<li>${esc(t.t)}${t.w?` <span class="guest">with ${esc(t.w)}</span>`:""}${t.n?` <span class="snote">${esc(t.n)}</span>`:""}</li>`;}).join("")}</ol>`:"").join("");
+    return `<div class="setlist"><h3>${esc(b)} <span class="count">${x.songs.length} song${x.songs.length==1?"":"s"}</span></h3>${x.partial?`<p class="snote">Only part of this setlist is known.</p>`:""}${body}<a class="src" href="${esc(x.url)}" target="_blank" rel="noopener">Source: setlist.fm ↗</a></div>`;}).join("");
+  const gh=guests.length?`<h2>Guest appearances <span class="count">${guests.length}</span></h2><div class="guests">${guests.map(x=>`<div class="gst"><b>${esc(x.w)}</b><span>joined ${esc(x.b)} for “${esc(x.t)}”</span></div>`).join("")}</div>`:"";
+  return gh+`<h2>Setlist${names.length>1?"s":""}</h2><div class="setlists">${blocks}</div>`;
+}
 function gigHTML(g,up){
   const [y,m,d]=g.date.split("-");
   const fest=!!g.festival;
@@ -144,6 +156,7 @@ gig(){
     <div class="gigtags">${up?`<span class="event">Coming up</span>`:""}${fest?`<span class="event fest">Festival</span>`:""}${!fest&&g.event?`<span class="event">${esc(g.event)}</span>`:""}</div>
     <h2>${fest?(up?"Acts I'm seeing":"Acts I saw"):"Line-up"} <span class="count">${g.bands.length}</span></h2>
     <div class="acts">${acts}</div>
+    ${setsHTML(g)}
     ${sameVenue.length?`<h2>More at ${esc(g.venue)} <span class="count">${sameVenue.length}</span></h2><div class="minis">${sameVenue.map(mini).join("")}</div>`:""}
     <div class="pager">${prev?`<a href="${gq(prev)}"><small>← Earlier gig</small><b>${esc(prev.festival?prev.event:(prev.bands[0]||prev.event))}</b></a>`:"<span></span>"}${next?`<a class="r" href="${gq(next)}"><small>Later gig →</small><b>${esc(next.festival?next.event:(next.bands[0]||next.event))}</b></a>`:""}</div>`;
 },
