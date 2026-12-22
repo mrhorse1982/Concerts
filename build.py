@@ -18,6 +18,14 @@ sets = json.load(open("setlists.json")) if os.path.exists("setlists.json") else 
 unknown = set(sets) - set(ids)
 assert not unknown, f"setlists.json has unknown gig ids: {unknown}"
 out = [dict(g, sets=sets[g["id"]]) if g["id"] in sets else g for g in rows]
+# photos: drop image files into photos/<gig id>/ and rebuild
+IMG = (".jpg", ".jpeg", ".png", ".webp", ".gif")
+for g in out:
+    d = os.path.join("photos", g["id"])
+    if os.path.isdir(d):
+        pics = sorted(f for f in os.listdir(d) if f.lower().endswith(IMG))
+        if pics:
+            g["photos"] = [f"photos/{g['id']}/{f}" for f in pics]
 open("data.js", "w").write("window.GIGS=" + json.dumps(out, ensure_ascii=False, indent=0) + ";\n")
 
 ver = hashlib.md5(b"".join(open(f, "rb").read() for f in ["data.js", "app.js", "style.css"])).hexdigest()[:8]

@@ -10,6 +10,8 @@ const vkey=g=>g.venue+"|"+town(g.city);
 const slug=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
 window.GIGS.forEach(g=>{if(!g.id)g.id=g.date+"-"+slug(g.festival?g.event:(g.bands[0]||g.event||"gig"));});
 const gq=g=>ROOT+"gig/"+g.id+".html";
+const bq=b=>ROOT+"band.html?b="+encodeURIComponent(b);
+const yq=y=>ROOT+"year.html?y="+y;
 const ALL=window.GIGS.slice().sort((a,b)=>b.date.localeCompare(a.date));
 const PAST=ALL.filter(g=>g.date<=todayISO), UP=ALL.filter(g=>g.date>todayISO).reverse();
 const FEST=PAST.filter(g=>g.festival);
@@ -33,12 +35,16 @@ function setsHTML(g){
   const gh=guests.length?`<h2>Guest appearances <span class="count">${guests.length}</span></h2><div class="guests">${guests.map(x=>`<div class="gst"><b>${esc(x.w)}</b><span>joined ${esc(x.b)} for “${esc(x.t)}”</span></div>`).join("")}</div>`:"";
   return gh+`<h2>Setlist${names.length>1?"s":""}</h2><div class="setlists">${blocks}</div>`;
 }
+function photosHTML(g){
+  if(!g.photos||!g.photos.length)return "";
+  return `<h2>Photos <span class="count">${g.photos.length}</span></h2><div class="photos">${g.photos.map((p,i)=>`<a href="${ROOT+p}" data-lb="${i}"><img src="${ROOT+p}" alt="Photo ${i+1} from ${esc(g.festival?g.event:g.bands[0])}" loading="lazy"></a>`).join("")}</div>`;
+}
 function gigHTML(g,up){
   const [y,m,d]=g.date.split("-");
   const fest=!!g.festival;
   const head=fest?g.event:(g.bands[0]||g.event||"");
   const rest=fest?g.bands:g.bands.slice(1);
-  const link=b=>`<a href="${q(b)}">${esc(b)}</a>`;
+  const link=b=>`<a href="${bq(b)}">${esc(b)}</a>`;
   let support="";
   if(rest.length){
     const more=rest.length>8?` <button data-more>+${rest.length-8} more</button><span hidden>, ${rest.slice(8).map(link).join(", ")}</span>`:"";
@@ -58,7 +64,7 @@ function azList(entries){
   const sorted=entries.slice().sort((a,b)=>a[0].replace(/^(the|\[)\s*/i,"").localeCompare(b[0].replace(/^(the|\[)\s*/i,""),"en",{sensitivity:"base"}));
   const key=s=>{const c=s.replace(/^(the|\[)\s*/i,"")[0].toUpperCase();return /[A-Z]/.test(c)?c:"#";};
   let letters=[],h="",cur="";
-  sorted.forEach(([k,n])=>{const L=key(k);if(L!==cur){cur=L;letters.push(L);h+=`<div class="letter" id="l-${L}">${L}</div>`;}h+=`<a class="row" href="${q(k)}">${esc(k)}<span>${n}</span></a>`;});
+  sorted.forEach(([k,n])=>{const L=key(k);if(L!==cur){cur=L;letters.push(L);h+=`<div class="letter" id="l-${L}">${L}</div>`;}h+=`<a class="row" href="${bq(k)}">${esc(k)}<span>${n}</span></a>`;});
   return `<div class="az">${letters.map(L=>`<a href="#l-${L}">${L}</a>`).join("")}</div><div class="list">${h}</div>`;
 }
 
@@ -156,7 +162,7 @@ gig(){
   sub.innerHTML=`${dt(g.date)}${g.end?` to ${dt(g.end)}`:""}<br><a href="${vq(g.venue,town(g.city))}">${esc(g.venue)}</a>${g.room?` (${esc(g.room)})`:""} · ${esc(g.city.replace(", England, United Kingdom",""))}${g.was?` <span class="was">then ${esc(g.was)}</span>`:""}`;
   const counts=new Map(bandCounts());
   const acts=g.bands.map((b,k)=>{const n=counts.get(b)||0;const role=fest?"":(k===0?"Headliner":"Support");
-    return `<a class="act${!fest&&k===0?" top":""}" href="${q(b)}"><span class="num">${k+1}</span><span class="aname">${esc(b)}${role?`<small>${role}</small>`:""}</span>${(()=>{const pr=ALL.filter(x=>x.date<g.date&&x.bands.includes(b)).length;return pr?`<span class="seen" title="Seen ${n}× in total">Seen ${pr}× before</span>`:"";})()}</a>`;}).join("");
+    return `<a class="act${!fest&&k===0?" top":""}" href="${bq(b)}"><span class="num">${k+1}</span><span class="aname">${esc(b)}${role?`<small>${role}</small>`:""}</span>${(()=>{const pr=ALL.filter(x=>x.date<g.date&&x.bands.includes(b)).length;return pr?`<span class="seen" title="Seen ${n}× in total">Seen ${pr}× before</span>`:"";})()}</a>`;}).join("");
   const sameVenue=ALL.filter(x=>x!==g&&x.venue===g.venue&&town(x.city)===town(g.city));
   const prev=ALL[i+1], next=ALL[i-1];
   const mini=x=>`<a class="mini" href="${gq(x)}"><b>${esc(x.festival?x.event:(x.bands[0]||x.event))}</b><span>${new Date(x.date+"T12:00:00").toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"})}</span></a>`;
@@ -164,13 +170,14 @@ gig(){
     <div class="gigtags">${up?`<span class="event soon">${daysTo(g)===1?"Tomorrow":"In "+daysTo(g)+" days"}</span>`:`<span class="event num">${ord(gigNo(g))} gig</span>`}${!up&&MILES.has(gigNo(g))?`<span class="event mile">🎉 Milestone: ${gigNo(g)===1?"my first gig":ord(gigNo(g))+" gig"}</span>`:""}${(()=>{const nw=g.bands.filter(b=>!ALL.some(x=>x.date<g.date&&x.bands.includes(b))).length;return nw?`<span class="event new">${nw} new act${nw==1?"":"s"} for me</span>`:"";})()}${fest?`<span class="event fest">Festival</span>`:""}${!fest&&g.event?`<span class="event">${esc(g.event)}</span>`:""}</div>
     <h2>${fest?(up?"Acts I'm seeing":"Acts I saw"):"Line-up"} <span class="count">${g.bands.length}</span></h2>
     <div class="acts">${acts}</div>
+    ${photosHTML(g)}
     ${setsHTML(g)}
     ${sameVenue.length?`<h2>More at ${esc(g.venue)} <span class="count">${sameVenue.length}</span></h2><div class="minis">${sameVenue.map(mini).join("")}</div>`:""}
     <div class="pager">${prev?`<a href="${gq(prev)}"><small>← Earlier gig</small><b>${esc(prev.festival?prev.event:(prev.bands[0]||prev.event))}</b></a>`:"<span></span>"}${next?`<a class="r" href="${gq(next)}"><small>Later gig →</small><b>${esc(next.festival?next.event:(next.bands[0]||next.event))}</b></a>`:""}</div>`;
 },
 songs(){
   const S=allSongs(), total=S.reduce((n,s)=>n+s.gigs.length,0);
-  const row=s=>`<div class="song"><div class="st"><b>${esc(s.t)}</b><a href="${q(s.b)}">${esc(s.b)}</a></div><div class="sg">${s.gigs.map(g=>`<a href="${gq(g)}">${new Date(g.date+"T12:00:00").toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"})}</a>`).join("")}</div><span class="sn">${s.gigs.length}×</span></div>`;
+  const row=s=>`<div class="song"><div class="st"><b>${esc(s.t)}</b><a href="${bq(s.b)}">${esc(s.b)}</a></div><div class="sg">${s.gigs.map(g=>`<a href="${gq(g)}">${new Date(g.date+"T12:00:00").toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"})}</a>`).join("")}</div><span class="sn">${s.gigs.length}×</span></div>`;
   $("app").innerHTML=`<div class="stats"><div class="stat"><b>${total}</b><small>Songs heard live</small></div><div class="stat"><b>${S.length}</b><small>Different songs</small></div><div class="stat"><b>${new Set(S.map(s=>s.b)).size}</b><small>Acts with setlists</small></div><div class="stat"><b>${PAST.filter(g=>g.sets).length}</b><small>Gigs with setlists</small></div></div>
   <h2>Heard most often</h2><div class="songs">${S.filter(s=>s.gigs.length>1).slice(0,20).map(row).join("")}</div>
   <div class="controls" style="margin-top:24px"><input type="search" id="sq" placeholder="Search every song I've heard live…" aria-label="Search songs"></div><h2>All songs <span class="count" id="scnt"></span></h2><div class="songs" id="slist"></div>`;
@@ -191,9 +198,57 @@ map(){
   const LBL={"Wolverhampton":"left","Birmingham":"bottom","Coventry":"right","Leicester":"top","Northampton":"bottom","Cambridge":"top","Macclesfield":"left","Manchester":"left"};
   uk.forEach(c=>{const p=CITY[c.c];if(!p)return;L.circleMarker(p,{radius:rad(c.gigs.length),color:"#ffc247",weight:2,fillColor:"#ff4d5e",fillOpacity:.55}).addTo(m).bindPopup(pop(c)).bindTooltip(`${esc(c.c)} · ${c.gigs.length}`,(()=>{const r=rad(c.gigs.length),d=LBL[c.c]||"right",o={right:[r,0],left:[-r,0],top:[0,-r],bottom:[0,r]}[d];return {permanent:!small||c.gigs.length>=10,direction:d,offset:o,className:"maplabel"};})());});
 },
+band(){
+  const b=new URLSearchParams(location.search).get("b")||"";
+  const list=ALL.filter(g=>g.bands.includes(b)), past=list.filter(g=>g.date<=todayISO), up=list.filter(g=>g.date>todayISO).reverse();
+  const h1=document.querySelector("header.hero h1"), sub=document.querySelector("header.hero .sub");
+  h1.textContent=b||"Band not found";document.title=(b||"Band")+" · Carl's Gigs";
+  if(!list.length){$("app").innerHTML=`<div class="empty">No gigs found for this band. <a href="acts.html">See all acts</a></div>`;return;}
+  const fmt=d=>new Date(d+"T12:00:00").toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric"});
+  const short=d=>new Date(d+"T12:00:00").toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"});
+  const chron=past.slice().reverse();
+  sub.textContent=past.length?`Seen ${past.length} time${past.length==1?"":"s"}`+(past.length>1?`, from ${fmt(chron[0].date)} to ${fmt(chron[chron.length-1].date)}.`:` on ${fmt(chron[0].date)}.`):"Not seen yet.";
+  const songs=new Map(), guests=[], spots=[];
+  past.forEach(g=>Object.entries(g.sets||{}).forEach(([a,x])=>x.songs.forEach(t=>{
+    if(a===b){if(/tape/i.test(t.n||""))return;const k=t.t.toLowerCase().replace(/[^a-z0-9]+/g," ").trim();const e=songs.get(k)||{t:t.t,gigs:[]};if(!e.gigs.includes(g))e.gigs.push(g);songs.set(k,e);if(t.w)guests.push({g,t:t.t,w:t.w});}
+    else if(t.w&&t.w.includes(b))spots.push({g,t:t.t,a});})));
+  const S=[...songs.values()].sort((x,y)=>y.gigs.length-x.gigs.length||x.t.localeCompare(y.t));
+  const vc=tally(past,g=>[vkey(g)]);
+  const head=past.filter(g=>!g.festival&&g.bands[0]===b).length;
+  $("app").innerHTML=`<div class="stats"><div class="stat"><b>${past.length}</b><small>Times seen</small></div><div class="stat"><b>${head}</b><small>As headliner</small></div><div class="stat"><b>${vc.length}</b><small>Venue${vc.length==1?"":"s"}</small></div><div class="stat"><b>${S.length}</b><small>Songs heard</small></div></div>
+  ${up.length?`<h2>Coming up <span class="count">${up.length}</span></h2>${up.map(g=>gigHTML(g,true)).join("")}`:""}
+  ${past.length?`<h2>Every time I've seen them <span class="count">${past.length}</span></h2>${past.map(g=>gigHTML(g)).join("")}`:""}
+  ${S.length?`<h2>Songs I've heard them play <span class="count">${S.length}</span></h2><div class="songs">${S.map(s=>`<div class="song"><div class="st"><b>${esc(s.t)}</b></div><div class="sg">${s.gigs.map(g=>`<a href="${gq(g)}">${short(g.date)}</a>`).join("")}</div><span class="sn">${s.gigs.length}×</span></div>`).join("")}</div>`:""}
+  ${guests.length?`<h2>Guests who joined them <span class="count">${guests.length}</span></h2><div class="guests">${guests.map(x=>`<a class="gst" href="${gq(x.g)}"><b>${esc(x.w)}</b><span>on “${esc(x.t)}”, ${short(x.g.date)}</span></a>`).join("")}</div>`:""}
+  ${spots.length?`<h2>Their guest spots <span class="count">${spots.length}</span></h2><div class="guests">${spots.map(x=>`<a class="gst" href="${gq(x.g)}"><b>With ${esc(x.a)}</b><span>on “${esc(x.t)}”, ${short(x.g.date)}</span></a>`).join("")}</div>`:""}`;
+},
+year(){
+  const years=[...new Set(ALL.map(g=>g.date.slice(0,4)))].sort();
+  const y=new URLSearchParams(location.search).get("y")||todayISO.slice(0,4);
+  const h1=document.querySelector("header.hero h1"), sub=document.querySelector("header.hero .sub");
+  h1.innerHTML=`${esc(y)} <span>in review</span>`;document.title=y+" in review · Carl's Gigs";
+  const tabs=`<div class="ytabs">${years.map(x=>`<a href="${yq(x)}"${x===y?' class="on"':""}>${x}</a>`).join("")}</div>`;
+  const list=ALL.filter(g=>g.date.slice(0,4)===y), past=list.filter(g=>g.date<=todayISO), up=list.filter(g=>g.date>todayISO).reverse();
+  if(!list.length){sub.textContent="No gigs this year.";$("app").innerHTML=tabs;return;}
+  const sets=past.reduce((n,g)=>n+g.bands.length,0);
+  const newActs=[...new Set(past.flatMap(g=>g.bands))].filter(b=>!PAST.some(x=>x.date<y+"-01-01"&&x.bands.includes(b)));
+  const vc=tally(past,g=>[vkey(g)]), bc=tally(past,g=>[...new Set(g.bands)]);
+  const sm=new Map();past.forEach(g=>Object.entries(g.sets||{}).forEach(([b,x])=>x.songs.forEach(t=>{if(/tape/i.test(t.n||""))return;const k=b+"|"+t.t.toLowerCase();const e=sm.get(k)||{t:t.t,b,n:0};e.n++;sm.set(k,e);})));
+  const songsN=[...sm.values()].reduce((n,s)=>n+s.n,0), topSongs=[...sm.values()].filter(s=>s.n>1).sort((a,b)=>b.n-a.n);
+  const guests=[];past.forEach(g=>Object.entries(g.sets||{}).forEach(([b,x])=>x.songs.forEach(t=>{if(t.w)guests.push({g,b,t:t.t,w:t.w});})));
+  sub.textContent=past.length?`${past.length} gig${past.length==1?"":"s"}, ${sets} set${sets==1?"":"s"} and ${newActs.length} act${newActs.length==1?"":"s"} I'd never seen before.`:`${up.length} gig${up.length==1?"":"s"} booked so far.`;
+  $("app").innerHTML=tabs+(past.length?`<div class="stats"><div class="stat"><b>${past.length}</b><small>Gigs</small></div><div class="stat"><b>${sets}</b><small>Sets seen</small></div><div class="stat"><b>${newActs.length}</b><small>New acts</small></div><div class="stat"><b>${songsN}</b><small>Songs heard</small></div></div>
+  <div class="two"><div class="card"><h3>Top venues</h3>${bars(vc.slice(0,6),k=>vq(...k.split("|")),k=>k.replace("|"," · "))}</div><div class="card"><h3>Most seen this year</h3>${bars(bc.slice(0,6),bq)}</div></div>`:"")+
+  (up.length?`<h2>Coming up <span class="count">${up.length}</span></h2>${up.map(g=>gigHTML(g,true)).join("")}`:"")+
+  (past.length?`<h2>Gigs <span class="count">${past.length}</span></h2>${past.map(g=>gigHTML(g)).join("")}`:"")+
+  (newActs.length?`<h2>New for me this year <span class="count">${newActs.length}</span></h2><div class="chips">${newActs.sort().map(b=>`<a href="${bq(b)}">${esc(b)}</a>`).join("")}</div>`:"")+
+  (topSongs.length?`<h2>Songs I heard more than once</h2><div class="chips">${topSongs.slice(0,30).map(s=>`<a href="${bq(s.b)}">${esc(s.t)} <small>${esc(s.b)} · ${s.n}×</small></a>`).join("")}</div>`:"")+
+  (guests.length?`<h2>Guest appearances <span class="count">${guests.length}</span></h2><div class="guests">${guests.map(x=>`<a class="gst" href="${gq(x.g)}"><b>${esc(x.w)}</b><span>joined ${esc(x.b)} for “${esc(x.t)}”</span></a>`).join("")}</div>`:"");
+},
+
 stats(){
   const yc=new Map(tally(PAST,g=>[g.date.slice(0,4)])), lastY=+todayISO.slice(0,4), max=Math.max(...yc.values());
-  let yh="";for(let y=+first;y<=lastY;y++){const n=yc.get(String(y))||0;yh+=n?`<a href="${q(String(y))}" title="${y}: ${n} gig${n==1?"":"s"}" style="height:${Math.max(n/max*100,4)}%"></a>`:`<span title="${y}: none" style="height:2%"></span>`;}
+  let yh="";for(let y=+first;y<=lastY;y++){const n=yc.get(String(y))||0;yh+=n?`<a href="${yq(y)}" title="${y}: ${n} gig${n==1?"":"s"}" style="height:${Math.max(n/max*100,4)}%"></a>`:`<span title="${y}: none" style="height:2%"></span>`;}
   const busiest=[...yc].sort((a,b)=>b[1]-a[1])[0];
   $("app").innerHTML=`
   <div class="stats">
@@ -202,9 +257,9 @@ stats(){
     <div class="stat"><b>${busiest[0]}</b><small>Busiest year (${busiest[1]})</small></div>
     <div class="stat"><b>${cityCounts().length}</b><small>Towns &amp; cities</small></div>
   </div>
-  <div class="card" style="margin-top:20px"><h3>Gigs per year</h3><div class="years">${yh}</div><div class="ylabels"><span>${first}</span><span>${lastY}</span></div></div>
+  <div class="card" style="margin-top:20px"><h3>Gigs per year <a class="more" href="year.html">Year in review →</a></h3><div class="years">${yh}</div><div class="ylabels"><span>${first}</span><span>${lastY}</span></div></div>
   <div class="two">
-    <div class="card"><h3>Most seen</h3>${bars(bandCounts().slice(0,15),q)}</div>
+    <div class="card"><h3>Most seen</h3>${bars(bandCounts().slice(0,15),bq)}</div>
     <div class="card"><h3>Favourite venues</h3>${bars(venueCounts().slice(0,15),k=>vq(...k.split("|")),k=>k.replace("|"," · "))}</div>
   </div>
   <div class="card"><h3>Top towns &amp; cities</h3>${bars(cityCounts().slice(0,10),q)}</div>`;
@@ -220,5 +275,5 @@ stats(){
   hero.prepend(b);
 })();
 document.querySelectorAll("nav.top a.link").forEach(a=>{if(a.dataset.p===page)a.classList.add("on");});
-document.addEventListener("click",e=>{const m=e.target.closest("[data-more]");if(m){m.nextElementSibling.hidden=false;m.remove();return;}if(e.target.closest("a,button"))return;const c=e.target.closest(".gig[data-href]");if(c)location.href=c.dataset.href;});
+document.addEventListener("click",e=>{const lb=e.target.closest("[data-lb]");if(lb){e.preventDefault();const d=document.createElement("div");d.className="lightbox";d.innerHTML=`<img src="${lb.getAttribute("href")}" alt="">`;d.onclick=()=>d.remove();document.body.append(d);return;}const m=e.target.closest("[data-more]");if(m){m.nextElementSibling.hidden=false;m.remove();return;}if(e.target.closest("a,button"))return;const c=e.target.closest(".gig[data-href]");if(c)location.href=c.dataset.href;});
 })();
