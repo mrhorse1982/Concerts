@@ -257,7 +257,9 @@ stats(){
     <div class="stat"><b>${busiest[0]}</b><small>Busiest year (${busiest[1]})</small></div>
     <div class="stat"><b>${cityCounts().length}</b><small>Towns &amp; cities</small></div>
   </div>
-  <div class="card" style="margin-top:20px"><h3>Gigs per year <a class="more" href="year.html">Year in review →</a></h3><div class="years">${yh}</div><div class="ylabels"><span>${first}</span><span>${lastY}</span></div></div>
+  <h2 style="margin-top:28px">Year in review <span class="count">tap a year</span></h2>
+  <div class="yrev">${[...new Set(ALL.map(g=>g.date.slice(0,4)))].sort().reverse().map(y=>{const n=PAST.filter(g=>g.date.startsWith(y)).length,u=UP.filter(g=>g.date.startsWith(y)).length;return `<a href="${yq(y)}"><b>${y}</b><span>${n?n+" gig"+(n==1?"":"s"):u+" booked"}</span></a>`;}).join("")}</div>
+  <div class="card" style="margin-top:20px"><h3>Gigs per year</h3><div class="years">${yh}</div><div class="ylabels"><span>${first}</span><span>${lastY}</span></div></div>
   <div class="two">
     <div class="card"><h3>Most seen</h3>${bars(bandCounts().slice(0,15),bq)}</div>
     <div class="card"><h3>Favourite venues</h3>${bars(venueCounts().slice(0,15),k=>vq(...k.split("|")),k=>k.replace("|"," · "))}</div>

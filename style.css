@@ -230,3 +230,9 @@ nav.top .brand{margin-right:10px}
 a.gst{text-decoration:none;color:inherit;display:block}
 .card h3 .more{float:right;font-size:.8rem;text-transform:none;letter-spacing:0}
 .stats+.two{margin-top:16px}
+.yrev{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:10px}
+.yrev a{display:block;text-decoration:none;color:var(--text);background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:14px;padding:12px 14px;position:relative;overflow:hidden;transition:transform .15s,border-color .15s}
+.yrev a::after{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:linear-gradient(var(--accent),var(--accent2))}
+.yrev a:hover{transform:translateY(-2px);border-color:var(--accent2)}
+.yrev b{display:block;font-family:var(--display);font-size:1.9rem;line-height:1;letter-spacing:.02em}
+.yrev span{color:var(--muted);font-size:.8rem}
