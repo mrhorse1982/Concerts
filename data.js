@@ -89,7 +89,8 @@ window.GIGS=[
 "end": null,
 "event": null,
 "bands": [
-"Ren"
+"Ren",
+"The Skinner Brothers"
 ],
 "venue": "OVO Arena Wembley",
 "city": "London, England, United Kingdom",
