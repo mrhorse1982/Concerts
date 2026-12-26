@@ -794,7 +794,8 @@ window.GIGS=[
 }
 ]
 }
-}
+},
+"ticket": "tickets/2026-07-03-biffy-clyro.jpg"
 },
 {
 "date": "2026-05-23",
@@ -3158,7 +3159,8 @@ window.GIGS=[
 ],
 "partial": true
 }
-}
+},
+"ticket": "tickets/2025-02-04-dropkick-murphys.jpg"
 },
 {
 "date": "2024-11-10",
@@ -3659,7 +3661,8 @@ window.GIGS=[
 }
 ]
 }
-}
+},
+"ticket": "tickets/2024-08-18-pj-harvey.jpg"
 },
 {
 "date": "2024-08-02",
@@ -3671,7 +3674,8 @@ window.GIGS=[
 "venue": "Gianpula Village",
 "city": "Ħaż-Żebbuġ, Malta",
 "festival": true,
-"id": "2024-08-02-world-club-dome-island-edition-malta"
+"id": "2024-08-02-world-club-dome-island-edition-malta",
+"ticket": "tickets/2024-08-02-world-club-dome-island-edition-malta.jpg"
 },
 {
 "date": "2024-05-25",
@@ -4539,7 +4543,8 @@ window.GIGS=[
 }
 ]
 }
-}
+},
+"ticket": "tickets/2023-10-11-funeral-for-a-friend.jpg"
 },
 {
 "date": "2023-08-28",
@@ -5234,7 +5239,8 @@ window.GIGS=[
 }
 ]
 }
-}
+},
+"ticket": "tickets/2023-07-08-blur.jpg"
 },
 {
 "date": "2023-06-29",
