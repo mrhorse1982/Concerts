@@ -236,3 +236,34 @@ a.gst{text-decoration:none;color:inherit;display:block}
 .yrev a:hover{transform:translateY(-2px);border-color:var(--accent2)}
 .yrev b{display:block;font-family:var(--display);font-size:1.9rem;line-height:1;letter-spacing:.02em}
 .yrev span{color:var(--muted);font-size:.8rem}
+/* phone menu: one swipeable row */
+@media(max-width:700px){
+nav.top{position:sticky}
+nav.top .wrap{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;padding-top:8px;padding-bottom:8px;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}
+nav.top .brand{width:auto;margin:0 8px 0 0;font-size:1.25rem;flex:none}
+nav.top a.link{flex:none;padding:8px 11px}
+nav.top .wrap::after{content:"";flex:none;width:28px}
+}
+/* songs grouped by act */
+.sgrp{background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:12px;margin-bottom:8px}
+.sgrp summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;padding:13px 16px;min-height:48px}
+.sgrp summary::-webkit-details-marker{display:none}
+.sgrp summary::after{content:"▾";margin-left:auto;color:var(--muted);transition:transform .15s}
+.sgrp[open] summary::after{transform:rotate(180deg)}
+.sgrp .songs{padding:0 10px 10px}
+.sgrp .song .st a{display:none}
+/* bigger tap targets on touch screens */
+@media(pointer:coarse),(max-width:700px){
+.support{line-height:1.9}
+.support a,.where a{display:inline-block;padding:6px 0}
+.support button{padding:6px 12px}
+.head a{display:inline-block;padding:4px 0}
+.song .sg{gap:8px}.song .sg a{padding:6px 12px;font-size:.8rem}
+.card h3 .more{display:inline-block;padding:8px 0}
+footer a{display:inline-block;padding:8px 0}
+}
+/* home tiles: no lonely box on phones */
+@media(max-width:700px){
+.stats{grid-template-columns:repeat(2,1fr)}
+.stats>.stat:last-child:nth-child(odd){grid-column:1/-1}
+}

@@ -34,18 +34,53 @@ def bust(h):
     h = re.sub(r'src="((?:\.\./)?)(data|app)\.js(\?v=\w+)?"', lambda m: f'src="{m.group(1)}{m.group(2)}.js?v={ver}"', h)
     return h
 
+BASE = "https://mrhorse1982.github.io/Concerts/"
+DESC = {
+    "index.html": "Every gig I've been to since 2003, and what's coming up next.",
+    "gigs.html": "Every gig I've been to, newest first, with setlists and support acts.",
+    "festivals.html": "The festivals I've been to and the acts I saw at each.",
+    "upcoming.html": "The gigs I've got booked next.",
+    "acts.html": "Every act I've seen live, and how many times.",
+    "venues.html": "Every venue I've been to, grouped by town and city.",
+    "songs.html": "Every song I've heard played live.",
+    "map.html": "A map of every town and city I've been to a gig in.",
+    "stats.html": "Most seen acts, gigs per year, top venues and towns.",
+    "year.html": "My gigs, year by year.",
+    "band.html": "Every time I've seen an act live.",
+    "404.html": "Every gig I've been to since 2003.",
+}
+def meta(h, desc, url):
+    h = re.sub(r"<!--og-->.*?<!--/og-->", "", h, flags=re.S)
+    t = re.search(r"<title>(.*?)</title>", h).group(1)
+    e = lambda s: s.replace("&", "&amp;").replace('"', "&quot;")
+    tags = (f'<!--og--><meta name="description" content="{e(desc)}">'
+            f'<meta property="og:type" content="website"><meta property="og:site_name" content="Carl\'s Gigs">'
+            f'<meta property="og:title" content="{e(t)}"><meta property="og:description" content="{e(desc)}">'
+            f'<meta property="og:url" content="{url}"><meta property="og:image" content="{BASE}og.png">'
+            f'<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">'
+            f'<meta name="twitter:card" content="summary_large_image"><!--/og-->')
+    return h.replace("</head>", tags + "\n</head>", 1)
+def nice(d):
+    import datetime
+    return datetime.date.fromisoformat(d).strftime("%a %-d %b %Y")
+
 tpl = open("gig.html").read()
 os.makedirs("gig", exist_ok=True)
 for f in glob.glob("gig/*.html"): os.remove(f)
 for g in rows:
     title = (g["event"] if g.get("festival") else (g["bands"][0] if g["bands"] else g.get("event"))) 
     h = tpl.replace('data-page="gig"', f'data-page="gig" data-id="{g["id"]}"')
-    h = re.sub(r"<title>.*?</title>", f"<title>{title} · {g['date']} · Carl's Gigs</title>", h)
+    h = re.sub(r"<title>.*?</title>", f"<title>{title} · {nice(g['date'])} · Carl's Gigs</title>", h)
     h = h.replace("<h1></h1>", f"<h1>{title}</h1>")
     h = re.sub(r'(href|src)="(?!https?:|#|/|\.\./)([^"]+)"', r'\1="../\2"', h)
     h = h.replace('href="../"', 'href="../../"')
+    acts = [a for a in g["bands"] if a != title]
+    desc = (f"{title}" + (f" with {', '.join(acts[:6])}" + (" and more" if len(acts) > 6 else "") if acts else "")
+            + f" · {g['venue']}, {g['city'].split(',')[0]} · {nice(g['date'])}")
+    h = meta(h, desc, f"{BASE}gig/{g['id']}.html")
     open(f"gig/{g['id']}.html", "w").write(bust(h).replace('<body', '<body data-root="../"', 1))
 for f in glob.glob("*.html"):
     src = open(f).read()
+    src = meta(src, DESC.get(f, DESC["index.html"]), BASE + ("" if f == "index.html" else f))
     open(f, "w").write(bust(src))
 print(len(rows), "gig pages, version", ver)
