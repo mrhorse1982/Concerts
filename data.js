@@ -4864,8 +4864,8 @@ window.GIGS=[
 }
 },
 {
-"date": "2023-07-20",
-"end": "2023-07-23",
+"date": "2023-07-21",
+"end": null,
 "event": "Bluedot Festival 2023",
 "bands": [
 "Django Django",
@@ -4875,7 +4875,7 @@ window.GIGS=[
 "venue": "Jodrell Bank Observatory",
 "city": "Macclesfield, England, United Kingdom",
 "festival": true,
-"id": "2023-07-20-bluedot-festival-2023",
+"id": "2023-07-21-bluedot-festival-2023",
 "sets": {
 "Django Django": {
 "url": "https://www.setlist.fm/setlist/django-django/2023/jodrell-bank-observatory-lower-withington-england-53a4bbb5.html",
@@ -5004,7 +5004,7 @@ window.GIGS=[
 ]
 }
 },
-"ticket": "tickets/2023-07-20-bluedot-festival-2023.jpg"
+"ticket": "tickets/2023-07-21-bluedot-festival-2023.jpg"
 },
 {
 "date": "2023-07-08",
