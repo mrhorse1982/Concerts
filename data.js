@@ -3665,7 +3665,7 @@ window.GIGS=[
 "ticket": "tickets/2024-08-18-pj-harvey.jpg"
 },
 {
-"date": "2024-08-02",
+"date": "2024-08-03",
 "end": "2024-08-04",
 "event": "World Club Dome Island Edition - Malta",
 "bands": [
@@ -3674,8 +3674,8 @@ window.GIGS=[
 "venue": "Gianpula Village",
 "city": "Ħaż-Żebbuġ, Malta",
 "festival": true,
-"id": "2024-08-02-world-club-dome-island-edition-malta",
-"ticket": "tickets/2024-08-02-world-club-dome-island-edition-malta.jpg"
+"id": "2024-08-03-world-club-dome-island-edition-malta",
+"ticket": "tickets/2024-08-03-world-club-dome-island-edition-malta.jpg"
 },
 {
 "date": "2024-05-25",

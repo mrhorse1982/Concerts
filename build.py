@@ -86,7 +86,8 @@ for g in rows:
     h = meta(h, desc, f"{BASE}gig/{g['id']}.html")
     open(f"gig/{g['id']}.html", "w").write(bust(h).replace('<body', '<body data-root="../"', 1))
 # old gig addresses that moved: old id -> new id
-MOVED = {"2023-07-20-bluedot-festival-2023": "2023-07-21-bluedot-festival-2023"}
+MOVED = {"2023-07-20-bluedot-festival-2023": "2023-07-21-bluedot-festival-2023",
+         "2024-08-02-world-club-dome-island-edition-malta": "2024-08-03-world-club-dome-island-edition-malta"}
 for o, n in MOVED.items():
     open(f"gig/{o}.html", "w").write(f'<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>Moved</title><link rel="canonical" href="{n}.html"><meta http-equiv="refresh" content="0; url={n}.html"></head><body><p><a href="{n}.html">This gig has moved. Tap here.</a></p><script>location.replace("{n}.html"+location.search+location.hash)</script></body></html>')
 for f in glob.glob("*.html"):
