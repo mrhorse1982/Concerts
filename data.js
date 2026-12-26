@@ -118,7 +118,8 @@ window.GIGS=[
 ],
 "venue": "The Asylum",
 "city": "Birmingham, England, United Kingdom",
-"id": "2027-02-27-mad-caddies"
+"id": "2027-02-27-mad-caddies",
+"ticket": "tickets/2027-02-27-mad-caddies.jpg"
 },
 {
 "date": "2027-02-04",
