@@ -35,6 +35,10 @@ function setsHTML(g){
   const gh=guests.length?`<h2>Guest appearances <span class="count">${guests.length}</span></h2><div class="guests">${guests.map(x=>`<div class="gst"><b>${esc(x.w)}</b><span>joined ${esc(x.b)} for “${esc(x.t)}”</span></div>`).join("")}</div>`:"";
   return gh+`<h2>Setlist${names.length>1?"s":""}</h2><div class="setlists">${blocks}</div>`;
 }
+function ticketHTML(g){
+  if(!g.ticket)return "";
+  return `<h2>My ticket</h2><div class="ticket"><a href="${ROOT+g.ticket}" data-lb="t"><img src="${ROOT+g.ticket}" alt="Ticket for ${esc(g.festival?g.event:g.bands[0])}" loading="lazy"></a></div>`;
+}
 function photosHTML(g){
   if(!g.photos||!g.photos.length)return "";
   return `<h2>Photos <span class="count">${g.photos.length}</span></h2><div class="photos">${g.photos.map((p,i)=>`<a href="${ROOT+p}" data-lb="${i}"><img src="${ROOT+p}" alt="Photo ${i+1} from ${esc(g.festival?g.event:g.bands[0])}" loading="lazy"></a>`).join("")}</div>`;
@@ -170,10 +174,14 @@ gig(){
     <div class="gigtags">${up?`<span class="event soon">${daysTo(g)===1?"Tomorrow":"In "+daysTo(g)+" days"}</span>`:`<span class="event num">${ord(gigNo(g))} gig</span>`}${!up&&MILES.has(gigNo(g))?`<span class="event mile">🎉 Milestone: ${gigNo(g)===1?"my first gig":ord(gigNo(g))+" gig"}</span>`:""}${(()=>{const nw=g.bands.filter(b=>!ALL.some(x=>x.date<g.date&&x.bands.includes(b))).length;return nw?`<span class="event new">${nw} new act${nw==1?"":"s"} for me</span>`:"";})()}${fest?`<span class="event fest">Festival</span>`:""}${!fest&&g.event?`<span class="event">${esc(g.event)}</span>`:""}</div>
     <h2>${fest?(up?"Acts I'm seeing":"Acts I saw"):"Line-up"} <span class="count">${g.bands.length}</span></h2>
     <div class="acts">${acts}</div>
-    ${photosHTML(g)}
+    ${ticketHTML(g)}${photosHTML(g)}
     ${setsHTML(g)}
     ${sameVenue.length?`<h2>More at ${esc(g.venue)} <span class="count">${sameVenue.length}</span></h2><div class="minis">${sameVenue.map(mini).join("")}</div>`:""}
     <div class="pager">${prev?`<a href="${gq(prev)}"><small>← Earlier gig</small><b>${esc(prev.festival?prev.event:(prev.bands[0]||prev.event))}</b></a>`:"<span></span>"}${next?`<a class="r" href="${gq(next)}"><small>Later gig →</small><b>${esc(next.festival?next.event:(next.bands[0]||next.event))}</b></a>`:""}</div>`;
+},
+tickets(){
+  const T=ALL.filter(g=>g.ticket).sort((x,y)=>y.date.localeCompare(x.date));
+  $("app").innerHTML=T.length?`<div class="tgrid">${T.map(g=>`<div class="tcard"><a href="${ROOT+g.ticket}" data-lb="t"><img src="${ROOT+g.ticket}" alt="Ticket for ${esc(g.festival?g.event:g.bands[0])}" loading="lazy"></a><a class="tinfo" href="${gq(g)}"><b>${esc(g.festival?g.event:g.bands[0])}</b><span>${new Date(g.date+"T12:00:00").toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"})} · ${esc(g.venue)}</span></a></div>`).join("")}</div>`:`<div class="empty">No tickets yet.</div>`;
 },
 songs(){
   const S=allSongs(), total=S.reduce((n,s)=>n+s.gigs.length,0);

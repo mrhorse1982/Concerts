@@ -26,6 +26,11 @@ for g in out:
         pics = sorted(f for f in os.listdir(d) if f.lower().endswith(IMG))
         if pics:
             g["photos"] = [f"photos/{g['id']}/{f}" for f in pics]
+# tickets: tickets/<gig id>.jpg (redacted images only)
+for g in out:
+    for ext in (".jpg", ".png", ".webp"):
+        if os.path.exists(f"tickets/{g['id']}{ext}"):
+            g["ticket"] = f"tickets/{g['id']}{ext}"
 open("data.js", "w").write("window.GIGS=" + json.dumps(out, ensure_ascii=False, indent=0) + ";\n")
 
 ver = hashlib.md5(b"".join(open(f, "rb").read() for f in ["data.js", "app.js", "style.css"])).hexdigest()[:8]
@@ -47,6 +52,7 @@ DESC = {
     "stats.html": "Most seen acts, gigs per year, top venues and towns.",
     "year.html": "My gigs, year by year.",
     "band.html": "Every time I've seen an act live.",
+    "tickets.html": "The gig tickets I've kept.",
     "404.html": "Every gig I've been to since 2003.",
 }
 def meta(h, desc, url):

@@ -1890,7 +1890,8 @@ window.GIGS=[
 ],
 "partial": true
 }
-}
+},
+"ticket": "tickets/2025-08-03-underworld.jpg"
 },
 {
 "date": "2025-08-01",
@@ -3284,7 +3285,8 @@ window.GIGS=[
 ],
 "venue": "Mama Roux",
 "city": "Birmingham, England, United Kingdom",
-"id": "2024-10-05-bedouin-soundclash"
+"id": "2024-10-05-bedouin-soundclash",
+"ticket": "tickets/2024-10-05-bedouin-soundclash.jpg"
 },
 {
 "date": "2024-10-03",
@@ -5000,7 +5002,8 @@ window.GIGS=[
 }
 ]
 }
-}
+},
+"ticket": "tickets/2023-07-20-bluedot-festival-2023.jpg"
 },
 {
 "date": "2023-07-08",
@@ -5339,7 +5342,8 @@ window.GIGS=[
 }
 ]
 }
-}
+},
+"ticket": "tickets/2023-06-29-electric-six.jpg"
 },
 {
 "date": "2023-06-15",
@@ -5462,7 +5466,8 @@ window.GIGS=[
 ],
 "partial": true
 }
-}
+},
+"ticket": "tickets/2023-06-15-terrorvision.jpg"
 },
 {
 "date": "2023-04-06",
