@@ -280,3 +280,13 @@ footer a{display:inline-block;padding:8px 0}
 .botmenu a{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:999px;background:#17161f;color:#ecebf0;border:1px solid #3a3746;text-decoration:none;font:600 15px/1.2 Inter,system-ui,-apple-system,Segoe UI,Arial,sans-serif;box-shadow:0 4px 14px #0003;transition:border-color .15s,transform .15s}
 .botmenu a:hover{border-color:var(--accent2);transform:translateY(-2px)}
 @media(max-width:440px){.botmenu{gap:8px}.botmenu a{padding:11px 13px;font-size:14px;gap:6px}}
+/* phone: main menu fixed at the bottom of the screen */
+@media(max-width:700px){
+nav.top{position:fixed;top:auto;bottom:0;left:0;right:0;border-bottom:none;border-top:1px solid #ffffff1a;background:#0c0b10f0;padding-bottom:env(safe-area-inset-bottom)}
+nav.top .brand{display:none}
+nav.top .wrap{padding-top:7px;padding-bottom:7px}
+nav.top a.link{display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 10px;font-size:.72rem;border-radius:12px}
+nav.top .ti{display:block;font-size:1.15rem;line-height:1}
+body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
+header.hero{padding-top:28px}
+}
