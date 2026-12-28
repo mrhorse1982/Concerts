@@ -261,7 +261,14 @@ window.GIGS=[
 ],
 "venue": "hmv Empire",
 "city": "Coventry, England, United Kingdom",
-"id": "2026-10-16-reef"
+"id": "2026-10-16-reef",
+"photos": [
+"photos/2026-10-16-reef/01.jpg",
+"photos/2026-10-16-reef/02.jpg",
+"photos/2026-10-16-reef/03.jpg",
+"photos/2026-10-16-reef/04.jpg",
+"photos/2026-10-16-reef/05.jpg"
+]
 },
 {
 "date": "2026-07-21",
