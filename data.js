@@ -249,7 +249,12 @@ window.GIGS=[
 }
 ]
 }
-}
+},
+"photos": [
+"photos/2026-11-10-soil/01.jpg",
+"photos/2026-11-10-soil/02.jpg",
+"photos/2026-11-10-soil/03.jpg"
+]
 },
 {
 "date": "2026-10-16",
