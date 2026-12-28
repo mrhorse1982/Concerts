@@ -232,8 +232,10 @@ band(){
   const S=[...songs.values()].sort((x,y)=>y.gigs.length-x.gigs.length||x.t.localeCompare(y.t));
   const vc=tally(past,g=>[vkey(g)]);
   const head=past.filter(g=>!g.festival&&g.bands[0]===b).length;
+  const pics=[];past.forEach(g=>(g.photos||[]).forEach((p,i)=>{const c=g.pcap&&g.pcap[i];if(c?c===b:(!g.festival&&g.bands[0]===b))pics.push({g,p,i});}));
   $("app").innerHTML=`<div class="stats"><div class="stat"><b>${past.length}</b><small>Times seen</small></div><div class="stat"><b>${head}</b><small>As headliner</small></div><div class="stat"><b>${vc.length}</b><small>Venue${vc.length==1?"":"s"}</small></div><div class="stat"><b>${S.length}</b><small>Songs heard</small></div></div>
   ${up.length?`<h2>Coming up <span class="count">${up.length}</span></h2>${up.map(g=>gigHTML(g,true)).join("")}`:""}
+  ${pics.length?`<h2>My photos <span class="count">${pics.length}</span></h2><div class="photos bandpics">${pics.map(({g,p,i})=>`<figure><a href="${ROOT+p}" data-lb="${i}"><img src="${ROOT+p}" alt="${esc(b)} live, ${short(g.date)}" loading="lazy"></a><figcaption><a href="${gq(g)}">${short(g.date)} · ${esc(g.venue)}</a></figcaption></figure>`).join("")}</div>`:""}
   ${past.length?`<h2>Every time I've seen them <span class="count">${past.length}</span></h2>${past.map(g=>gigHTML(g)).join("")}`:""}
   ${S.length?`<h2>Songs I've heard them play <span class="count">${S.length}</span></h2><div class="songs">${S.map(s=>`<div class="song"><div class="st"><b>${esc(s.t)}</b></div><div class="sg">${s.gigs.map(g=>`<a href="${gq(g)}">${short(g.date)}</a>`).join("")}</div><span class="sn">${s.gigs.length}×</span></div>`).join("")}</div>`:""}
   ${guests.length?`<h2>Guests who joined them <span class="count">${guests.length}</span></h2><div class="guests">${guests.map(x=>`<a class="gst" href="${gq(x.g)}"><b>${esc(x.w)}</b><span>on “${esc(x.t)}”, ${short(x.g.date)}</span></a>`).join("")}</div>`:""}
