@@ -374,7 +374,23 @@ window.GIGS=[
 "Set 2"
 ]
 }
-}
+},
+"photos": [
+"photos/2026-07-21-the-flaming-lips/01.jpg",
+"photos/2026-07-21-the-flaming-lips/02.jpg",
+"photos/2026-07-21-the-flaming-lips/03.jpg",
+"photos/2026-07-21-the-flaming-lips/04.jpg",
+"photos/2026-07-21-the-flaming-lips/05.jpg",
+"photos/2026-07-21-the-flaming-lips/06.jpg",
+"photos/2026-07-21-the-flaming-lips/07.jpg",
+"photos/2026-07-21-the-flaming-lips/08.jpg",
+"photos/2026-07-21-the-flaming-lips/09.jpg",
+"photos/2026-07-21-the-flaming-lips/10.jpg",
+"photos/2026-07-21-the-flaming-lips/11.jpg",
+"photos/2026-07-21-the-flaming-lips/12.jpg",
+"photos/2026-07-21-the-flaming-lips/13.jpg",
+"photos/2026-07-21-the-flaming-lips/14.jpg"
+]
 },
 {
 "date": "2026-07-07",
