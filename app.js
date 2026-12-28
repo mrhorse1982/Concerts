@@ -180,8 +180,17 @@ gig(){
     <div class="pager">${prev?`<a href="${gq(prev)}"><small>← Earlier gig</small><b>${esc(prev.festival?prev.event:(prev.bands[0]||prev.event))}</b></a>`:"<span></span>"}${next?`<a class="r" href="${gq(next)}"><small>Later gig →</small><b>${esc(next.festival?next.event:(next.bands[0]||next.event))}</b></a>`:""}</div>`;
 },
 tickets(){
+  const view=new URLSearchParams(location.search).get("v")==="photos"?"photos":"tickets";
   const T=ALL.filter(g=>g.ticket).sort((x,y)=>y.date.localeCompare(x.date));
-  $("app").innerHTML=T.length?`<div class="tgrid">${T.map(g=>`<div class="tcard"><a href="${ROOT+g.ticket}" data-lb="t"><img src="${ROOT+g.ticket}" alt="Ticket for ${esc(g.festival?g.event:g.bands[0])}" loading="lazy"></a><a class="tinfo" href="${gq(g)}"><b>${esc(g.festival?g.event:g.bands[0])}</b><span>${new Date(g.date+"T12:00:00").toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"})} · ${esc(g.venue)}</span></a></div>`).join("")}</div>`:`<div class="empty">No tickets yet.</div>`;
+  const P=ALL.filter(g=>g.photos&&g.photos.length).sort((x,y)=>y.date.localeCompare(x.date));
+  const nP=P.reduce((n,g)=>n+g.photos.length,0);
+  const name=g=>esc(g.festival?g.event:g.bands[0]);
+  const day=g=>new Date(g.date+"T12:00:00").toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"});
+  const tabs=`<div class="ytabs ctabs"><a href="tickets.html"${view==="tickets"?' class="on"':""}>🎟️ Tickets <span>${T.length}</span></a><a href="tickets.html?v=photos"${view==="photos"?' class="on"':""}>📸 Photos <span>${nP}</span></a></div>`;
+  let body;
+  if(view==="tickets")body=T.length?`<div class="tgrid">${T.map(g=>`<div class="tcard"><a href="${ROOT+g.ticket}" data-lb="t"><img src="${ROOT+g.ticket}" alt="Ticket for ${name(g)}" loading="lazy"></a><a class="tinfo" href="${gq(g)}"><b>${name(g)}</b><span>${day(g)} · ${esc(g.venue)}</span></a></div>`).join("")}</div>`:`<div class="empty">No tickets yet.</div>`;
+  else body=P.length?P.map(g=>`<h2 class="cgig"><a href="${gq(g)}">${name(g)}</a> <span class="count">${day(g)} · ${esc(g.venue)}</span></h2><div class="photos">${g.photos.map((p,i)=>`<figure><a href="${ROOT+p}" data-lb="${i}"><img src="${ROOT+p}" alt="${esc((g.pcap&&g.pcap[i])||("Photo from "+(g.festival?g.event:g.bands[0])))}" loading="lazy"></a>${g.pcap&&g.pcap[i]?`<figcaption>${esc(g.pcap[i])}</figcaption>`:""}</figure>`).join("")}</div>`).join(""):`<div class="empty">No photos yet.</div>`;
+  $("app").innerHTML=tabs+body;
 },
 songs(){
   const S=allSongs(), total=S.reduce((n,s)=>n+s.gigs.length,0);

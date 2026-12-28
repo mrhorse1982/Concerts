@@ -291,3 +291,7 @@ body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
 header.hero{padding-top:28px}
 }
 .photos figure{margin:0}.photos figcaption{color:var(--muted);font-size:.82rem;margin-top:6px;padding-left:2px}
+.ctabs{margin:6px 0 22px}.ctabs a span{opacity:.7;font-size:.85em;margin-left:4px}
+.ctabs a{font-size:1rem;padding:10px 18px}
+h2.cgig{margin-top:30px}h2.cgig a{color:inherit;text-decoration:none}h2.cgig a:hover{color:var(--accent2)}
+body[data-page="tickets"] .photos{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}body[data-page="tickets"] .photos figcaption{font-size:.75rem}
