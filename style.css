@@ -290,3 +290,4 @@ nav.top .ti{display:block;font-size:1.15rem;line-height:1}
 body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
 header.hero{padding-top:28px}
 }
+.photos figure{margin:0}.photos figcaption{color:var(--muted);font-size:.82rem;margin-top:6px;padding-left:2px}

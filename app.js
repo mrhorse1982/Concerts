@@ -41,7 +41,7 @@ function ticketHTML(g){
 }
 function photosHTML(g){
   if(!g.photos||!g.photos.length)return "";
-  return `<h2>Photos <span class="count">${g.photos.length}</span></h2><div class="photos">${g.photos.map((p,i)=>`<a href="${ROOT+p}" data-lb="${i}"><img src="${ROOT+p}" alt="Photo ${i+1} from ${esc(g.festival?g.event:g.bands[0])}" loading="lazy"></a>`).join("")}</div>`;
+  return `<h2>Photos <span class="count">${g.photos.length}</span></h2><div class="photos">${g.photos.map((p,i)=>`<figure><a href="${ROOT+p}" data-lb="${i}"><img src="${ROOT+p}" alt="${esc((g.pcap&&g.pcap[i])||("Photo "+(i+1)+" from "+(g.festival?g.event:g.bands[0])))}" loading="lazy"></a>${g.pcap&&g.pcap[i]?`<figcaption>${esc(g.pcap[i])}</figcaption>`:""}</figure>`).join("")}</div>`;
 }
 function gigHTML(g,up){
   const [y,m,d]=g.date.split("-");

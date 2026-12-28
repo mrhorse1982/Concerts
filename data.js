@@ -254,6 +254,11 @@ window.GIGS=[
 "photos/2026-11-10-soil/01.jpg",
 "photos/2026-11-10-soil/02.jpg",
 "photos/2026-11-10-soil/03.jpg"
+],
+"pcap": [
+"Soil",
+"Finger Eleven",
+"Finger Eleven"
 ]
 },
 {
@@ -273,6 +278,13 @@ window.GIGS=[
 "photos/2026-10-16-reef/03.jpg",
 "photos/2026-10-16-reef/04.jpg",
 "photos/2026-10-16-reef/05.jpg"
+],
+"pcap": [
+"These Wicked Rivers",
+"These Wicked Rivers",
+"These Wicked Rivers",
+"Reef",
+"Reef"
 ]
 },
 {

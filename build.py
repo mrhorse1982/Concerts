@@ -26,6 +26,10 @@ for g in out:
         pics = sorted(f for f in os.listdir(d) if f.lower().endswith(IMG))
         if pics:
             g["photos"] = [f"photos/{g['id']}/{f}" for f in pics]
+            cf = os.path.join(d, "captions.json")
+            if os.path.exists(cf):
+                cap = json.load(open(cf))
+                g["pcap"] = [cap.get(f, "") for f in pics]
 # tickets: tickets/<gig id>.jpg (redacted images only)
 for g in out:
     for ext in (".jpg", ".png", ".webp"):
